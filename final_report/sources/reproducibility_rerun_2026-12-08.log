@@ -1,0 +1,7 @@
+[eda] 232 notes, 12060 tokens  (1s)
+[ner-eval] done (191s)
+[ner-predict] 37619 spans (210s)
+[cluster] {'algorithm': 'ward', 'k': 90} (233s)
+[rag] done (239s)
+files compared: 27
+REPRODUCIBLE: all output files are byte-identical.

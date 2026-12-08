@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 432" width="760" height="432" role="img" aria-label="Most frequent diagnosis → medication pairs in the NER output (released notes)">
+<rect width="760" height="432" fill="#ffffff"/>
+<text x="14.0" y="24.0" font-size="15" text-anchor="start" font-weight="bold" fill="#191919" font-family="'Noto Sans','Noto Sans Bengali',sans-serif">Most frequent diagnosis → medication pairs in the NER output (released notes)</text>
+<text x="14.0" y="43.0" font-size="11.5" text-anchor="start" font-weight="normal" fill="#5b5b5b" font-family="'Noto Sans','Noto Sans Bengali',sans-serif">Computed from within-note co-occurrence of predicted DIAGNOSIS and MEDICATION spans</text>
+<line x1="400.0" x2="400.0" y1="70" y2="382" stroke="#e4e4e4" stroke-width="1"/>
+<text x="400.0" y="397.0" font-size="10.5" text-anchor="middle" font-weight="normal" fill="#5b5b5b" font-family="'Noto Sans','Noto Sans Bengali',sans-serif">0</text>
+<line x1="444.0" x2="444.0" y1="70" y2="382" stroke="#e4e4e4" stroke-width="1"/>
+<text x="444.0" y="397.0" font-size="10.5" text-anchor="middle" font-weight="normal" fill="#5b5b5b" font-family="'Noto Sans','Noto Sans Bengali',sans-serif">2</text>
+<line x1="488.0" x2="488.0" y1="70" y2="382" stroke="#e4e4e4" stroke-width="1"/>
+<text x="488.0" y="397.0" font-size="10.5" text-anchor="middle" font-weight="normal" fill="#5b5b5b" font-family="'Noto Sans','Noto Sans Bengali',sans-serif">4</text>
+<line x1="532.0" x2="532.0" y1="70" y2="382" stroke="#e4e4e4" stroke-width="1"/>
+<text x="532.0" y="397.0" font-size="10.5" text-anchor="middle" font-weight="normal" fill="#5b5b5b" font-family="'Noto Sans','Noto Sans Bengali',sans-serif">6</text>
+<line x1="576.0" x2="576.0" y1="70" y2="382" stroke="#e4e4e4" stroke-width="1"/>
+<text x="576.0" y="397.0" font-size="10.5" text-anchor="middle" font-weight="normal" fill="#5b5b5b" font-family="'Noto Sans','Noto Sans Bengali',sans-serif">8</text>
+<line x1="620.0" x2="620.0" y1="70" y2="382" stroke="#e4e4e4" stroke-width="1"/>
+<text x="620.0" y="397.0" font-size="10.5" text-anchor="middle" font-weight="normal" fill="#5b5b5b" font-family="'Noto Sans','Noto Sans Bengali',sans-serif">10</text>
+<line x1="664.0" x2="664.0" y1="70" y2="382" stroke="#e4e4e4" stroke-width="1"/>
+<text x="664.0" y="397.0" font-size="10.5" text-anchor="middle" font-weight="normal" fill="#5b5b5b" font-family="'Noto Sans','Noto Sans Bengali',sans-serif">12</text>
+<line x1="708.0" x2="708.0" y1="70" y2="382" stroke="#e4e4e4" stroke-width="1"/>
+<text x="708.0" y="397.0" font-size="10.5" text-anchor="middle" font-weight="normal" fill="#5b5b5b" font-family="'Noto Sans','Noto Sans Bengali',sans-serif">14</text>
+<line x1="400" x2="400" y1="70" y2="382" stroke="#9a9a9a" stroke-width="1"/>
+<path d="M400.0,73.9 L661.0,73.9 Q664.0,73.9 664.0,76.9 L664.0,89.1 Q664.0,92.1 661.0,92.1 L400.0,92.1 Z" fill="#257de0"><title>সেবোরিক ডার্মাটাইটিস → হালকা স্টেরয়েড লোশন · Notes: 12</title></path>
+<text x="668.0" y="86.5" font-size="9.5" text-anchor="start" font-weight="normal" fill="#191919" font-family="'Noto Sans','Noto Sans Bengali',sans-serif">12</text>
+<text x="392.0" y="87.0" font-size="12.5" text-anchor="end" font-weight="normal" fill="#191919" font-family="'Noto Sans','Noto Sans Bengali',sans-serif">সেবোরিক ডার্মাটাইটিস → হালকা স্টেরয়েড লোশন</text>
+<path d="M400.0,99.9 L573.0,99.9 Q576.0,99.9 576.0,102.9 L576.0,115.1 Q576.0,118.1 573.0,118.1 L400.0,118.1 Z" fill="#257de0"><title>মেলাজমা → ভিটামিন সি সিরাম · Notes: 8</title></path>
+<text x="580.0" y="112.5" font-size="9.5" text-anchor="start" font-weight="normal" fill="#191919" font-family="'Noto Sans','Noto Sans Bengali',sans-serif">8</text>
+<text x="392.0" y="113.0" font-size="12.5" text-anchor="end" font-weight="normal" fill="#191919" font-family="'Noto Sans','Noto Sans Bengali',sans-serif">মেলাজমা → ভিটামিন সি সিরাম</text>
+<path d="M400.0,125.9 L573.0,125.9 Q576.0,125.9 576.0,128.9 L576.0,141.1 Q576.0,144.1 573.0,144.1 L400.0,144.1 Z" fill="#257de0"><title>মেলাজমা → ট্রেটিনোইন ০.০২৫% ক্রিম · Notes: 8</title></path>
+<text x="580.0" y="138.5" font-size="9.5" text-anchor="start" font-weight="normal" fill="#191919" font-family="'Noto Sans','Noto Sans Bengali',sans-serif">8</text>
+<text x="392.0" y="139.0" font-size="12.5" text-anchor="end" font-weight="normal" fill="#191919" font-family="'Noto Sans','Noto Sans Bengali',sans-serif">মেলাজমা → ট্রেটিনোইন ০.০২৫% ক্রিম</text>
+<path d="M400.0,151.9 L573.0,151.9 Q576.0,151.9 576.0,154.9 L576.0,167.1 Q576.0,170.1 573.0,170.1 L400.0,170.1 Z" fill="#257de0"><title>নন-সেগমেন্টাল ভিটিলিগো → টাক্রোলিমাস ০.১% মলম · Notes: 8</title></path>
+<text x="580.0" y="164.5" font-size="9.5" text-anchor="start" font-weight="normal" fill="#191919" font-family="'Noto Sans','Noto Sans Bengali',sans-serif">8</text>
+<text x="392.0" y="165.0" font-size="12.5" text-anchor="end" font-weight="normal" fill="#191919" font-family="'Noto Sans','Noto Sans Bengali',sans-serif">নন-সেগমেন্টাল ভিটিলিগো → টাক্রোলিমাস ০.১% মলম</text>
+<path d="M400.0,177.9 L573.0,177.9 Q576.0,177.9 576.0,180.9 L576.0,193.1 Q576.0,196.1 573.0,196.1 L400.0,196.1 Z" fill="#257de0"><title>বারবার মুখের ঘা → বি-কমপ্লেক্স ট্যাবলেট · Notes: 8</title></path>
+<text x="580.0" y="190.5" font-size="9.5" text-anchor="start" font-weight="normal" fill="#191919" font-family="'Noto Sans','Noto Sans Bengali',sans-serif">8</text>
+<text x="392.0" y="191.0" font-size="12.5" text-anchor="end" font-weight="normal" fill="#191919" font-family="'Noto Sans','Noto Sans Bengali',sans-serif">বারবার মুখের ঘা → বি-কমপ্লেক্স ট্যাবলেট</text>
+<path d="M400.0,203.9 L573.0,203.9 Q576.0,203.9 576.0,206.9 L576.0,219.1 Q576.0,222.1 573.0,222.1 L400.0,222.1 Z" fill="#257de0"><title>অ্যাকনে ভালগারিস → বেনজয়েল পারঅক্সাইড ২.৫% জেল · Notes: 8</title></path>
+<text x="580.0" y="216.5" font-size="9.5" text-anchor="start" font-weight="normal" fill="#191919" font-family="'Noto Sans','Noto Sans Bengali',sans-serif">8</text>
+<text x="392.0" y="217.0" font-size="12.5" text-anchor="end" font-weight="normal" fill="#191919" font-family="'Noto Sans','Noto Sans Bengali',sans-serif">অ্যাকনে ভালগারিস → বেনজয়েল পারঅক্সাইড ২.৫% জেল</text>
+<path d="M400.0,229.9 L573.0,229.9 Q576.0,229.9 576.0,232.9 L576.0,245.1 Q576.0,248.1 573.0,248.1 L400.0,248.1 Z" fill="#257de0"><title>অ্যাকনে ভালগারিস → ডক্সিসাইক্লিন · Notes: 8</title></path>
+<text x="580.0" y="242.5" font-size="9.5" text-anchor="start" font-weight="normal" fill="#191919" font-family="'Noto Sans','Noto Sans Bengali',sans-serif">8</text>
+<text x="392.0" y="243.0" font-size="12.5" text-anchor="end" font-weight="normal" fill="#191919" font-family="'Noto Sans','Noto Sans Bengali',sans-serif">অ্যাকনে ভালগারিস → ডক্সিসাইক্লিন</text>
+<path d="M400.0,255.9 L551.0,255.9 Q554.0,255.9 554.0,258.9 L554.0,271.1 Q554.0,274.1 551.0,274.1 L400.0,274.1 Z" fill="#257de0"><title>সেবোরিক ডার্মাটাইটিস → কিটোকোনাজল ২% শ্যাম্পু · Notes: 7</title></path>
+<text x="558.0" y="268.5" font-size="9.5" text-anchor="start" font-weight="normal" fill="#191919" font-family="'Noto Sans','Noto Sans Bengali',sans-serif">7</text>
+<text x="392.0" y="269.0" font-size="12.5" text-anchor="end" font-weight="normal" fill="#191919" font-family="'Noto Sans','Noto Sans Bengali',sans-serif">সেবোরিক ডার্মাটাইটিস → কিটোকোনাজল ২% শ্যাম্পু</text>
+<path d="M400.0,281.9 L551.0,281.9 Q554.0,281.9 554.0,284.9 L554.0,297.1 Q554.0,300.1 551.0,300.1 L400.0,300.1 Z" fill="#257de0"><title>গোড়ালিব্যথা → প্লান্টার ফ্যাসিয়া · Notes: 7</title></path>
+<text x="558.0" y="294.5" font-size="9.5" text-anchor="start" font-weight="normal" fill="#191919" font-family="'Noto Sans','Noto Sans Bengali',sans-serif">7</text>
+<text x="392.0" y="295.0" font-size="12.5" text-anchor="end" font-weight="normal" fill="#191919" font-family="'Noto Sans','Noto Sans Bengali',sans-serif">গোড়ালিব্যথা → প্লান্টার ফ্যাসিয়া</text>
+<path d="M400.0,307.9 L551.0,307.9 Q554.0,307.9 554.0,310.9 L554.0,323.1 Q554.0,326.1 551.0,326.1 L400.0,326.1 Z" fill="#257de0"><title>প্লান্টার ফ্যাসাইটিস → প্লান্টার ফ্যাসিয়া · Notes: 7</title></path>
+<text x="558.0" y="320.5" font-size="9.5" text-anchor="start" font-weight="normal" fill="#191919" font-family="'Noto Sans','Noto Sans Bengali',sans-serif">7</text>
+<text x="392.0" y="321.0" font-size="12.5" text-anchor="end" font-weight="normal" fill="#191919" font-family="'Noto Sans','Noto Sans Bengali',sans-serif">প্লান্টার ফ্যাসাইটিস → প্লান্টার ফ্যাসিয়া</text>
+<path d="M400.0,333.9 L551.0,333.9 Q554.0,333.9 554.0,336.9 L554.0,349.1 Q554.0,352.1 551.0,352.1 L400.0,352.1 Z" fill="#257de0"><title>কর্নিয়াল অ্যাব্রেশন → সাইক্লোপেন্টোলেট ১% আই ড্রপ · Notes: 7</title></path>
+<text x="558.0" y="346.5" font-size="9.5" text-anchor="start" font-weight="normal" fill="#191919" font-family="'Noto Sans','Noto Sans Bengali',sans-serif">7</text>
+<text x="392.0" y="347.0" font-size="12.5" text-anchor="end" font-weight="normal" fill="#191919" font-family="'Noto Sans','Noto Sans Bengali',sans-serif">কর্নিয়াল অ্যাব্রেশন → সাইক্লোপেন্টোলেট ১% আই ড্রপ</text>
+<path d="M400.0,359.9 L551.0,359.9 Q554.0,359.9 554.0,362.9 L554.0,375.1 Q554.0,378.1 551.0,378.1 L400.0,378.1 Z" fill="#257de0"><title>চোখে ধুলো/কণা পড়া → সাইক্লোপেন্টোলেট ১% আই ড্রপ · Notes: 7</title></path>
+<text x="558.0" y="372.5" font-size="9.5" text-anchor="start" font-weight="normal" fill="#191919" font-family="'Noto Sans','Noto Sans Bengali',sans-serif">7</text>
+<text x="392.0" y="373.0" font-size="12.5" text-anchor="end" font-weight="normal" fill="#191919" font-family="'Noto Sans','Noto Sans Bengali',sans-serif">চোখে ধুলো/কণা পড়া → সাইক্লোপেন্টোলেট ১% আই ড্রপ</text>
+<text x="554.0" y="422.0" font-size="12" text-anchor="middle" font-weight="bold" fill="#191919" font-family="'Noto Sans','Noto Sans Bengali',sans-serif">Number of notes in which both entities were predicted</text>
+<text x="16.0" y="226.0" font-size="12" text-anchor="middle" font-weight="bold" fill="#191919" font-family="'Noto Sans','Noto Sans Bengali',sans-serif" transform="rotate(-90 16.0 226.0)">Diagnosis → medication pair</text>
+</svg>

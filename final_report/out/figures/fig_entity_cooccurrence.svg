@@ -1,0 +1,281 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 560" width="760" height="560" role="img" aria-label="Entity-type co-occurrence in the NER output on the 1,691 released notes">
+<rect width="760" height="560" fill="#ffffff"/>
+<text x="14.0" y="24.0" font-size="15" text-anchor="start" font-weight="bold" fill="#191919" font-family="'Noto Sans','Noto Sans Bengali',sans-serif">Entity-type co-occurrence in the NER output on the 1,691 released notes</text>
+<text x="14.0" y="43.0" font-size="11.5" text-anchor="start" font-weight="normal" fill="#5b5b5b" font-family="'Noto Sans','Noto Sans Bengali',sans-serif">Share of notes containing type A that also contain type B (predicted entities)</text>
+<text x="182.0" y="92.0" font-size="10.5" text-anchor="end" font-weight="normal" fill="#191919" font-family="'Noto Sans','Noto Sans Bengali',sans-serif">DIAGNOSIS</text>
+<rect x="191.0" y="71.0" width="44.0" height="34.0" rx="2" fill="#0d4a96"><title>DIAGNOSIS → DIAGNOSIS: 1.00</title></rect>
+<text x="213.0" y="91.5" font-size="9" text-anchor="middle" font-weight="normal" fill="#ffffff" font-family="'Noto Sans','Noto Sans Bengali',sans-serif">1.00</text>
+<rect x="237.0" y="71.0" width="44.0" height="34.0" rx="2" fill="#0e4b96"><title>DIAGNOSIS → SYMPTOM: 1.00</title></rect>
+<text x="259.0" y="91.5" font-size="9" text-anchor="middle" font-weight="normal" fill="#ffffff" font-family="'Noto Sans','Noto Sans Bengali',sans-serif">1.00</text>
+<rect x="283.0" y="71.0" width="44.0" height="34.0" rx="2" fill="#124e98"><title>DIAGNOSIS → MEDICATION: 0.98</title></rect>
+<text x="305.0" y="91.5" font-size="9" text-anchor="middle" font-weight="normal" fill="#ffffff" font-family="'Noto Sans','Noto Sans Bengali',sans-serif">0.98</text>
+<rect x="329.0" y="71.0" width="44.0" height="34.0" rx="2" fill="#17529b"><title>DIAGNOSIS → DOSAGE: 0.96</title></rect>
+<text x="351.0" y="91.5" font-size="9" text-anchor="middle" font-weight="normal" fill="#ffffff" font-family="'Noto Sans','Noto Sans Bengali',sans-serif">0.96</text>
+<rect x="375.0" y="71.0" width="44.0" height="34.0" rx="2" fill="#3c6eab"><title>DIAGNOSIS → TEST: 0.79</title></rect>
+<text x="397.0" y="91.5" font-size="9" text-anchor="middle" font-weight="normal" fill="#ffffff" font-family="'Noto Sans','Noto Sans Bengali',sans-serif">0.79</text>
+<rect x="421.0" y="71.0" width="44.0" height="34.0" rx="2" fill="#6088bb"><title>DIAGNOSIS → TEST_RESULT: 0.64</title></rect>
+<text x="443.0" y="91.5" font-size="9" text-anchor="middle" font-weight="normal" fill="#ffffff" font-family="'Noto Sans','Noto Sans Bengali',sans-serif">0.64</text>
+<rect x="467.0" y="71.0" width="44.0" height="34.0" rx="2" fill="#17529b"><title>DIAGNOSIS → BODY_SITE: 0.96</title></rect>
+<text x="489.0" y="91.5" font-size="9" text-anchor="middle" font-weight="normal" fill="#ffffff" font-family="'Noto Sans','Noto Sans Bengali',sans-serif">0.96</text>
+<rect x="513.0" y="71.0" width="44.0" height="34.0" rx="2" fill="#d3dfef"><title>DIAGNOSIS → PROCEDURE: 0.13</title></rect>
+<text x="535.0" y="91.5" font-size="9" text-anchor="middle" font-weight="normal" fill="#191919" font-family="'Noto Sans','Noto Sans Bengali',sans-serif">0.13</text>
+<rect x="559.0" y="71.0" width="44.0" height="34.0" rx="2" fill="#0d4a96"><title>DIAGNOSIS → TEMPORAL: 1.00</title></rect>
+<text x="581.0" y="91.5" font-size="9" text-anchor="middle" font-weight="normal" fill="#ffffff" font-family="'Noto Sans','Noto Sans Bengali',sans-serif">1.00</text>
+<rect x="605.0" y="71.0" width="44.0" height="34.0" rx="2" fill="#6990c0"><title>DIAGNOSIS → NEG_UNCERT.: 0.59</title></rect>
+<text x="627.0" y="91.5" font-size="9" text-anchor="middle" font-weight="normal" fill="#ffffff" font-family="'Noto Sans','Noto Sans Bengali',sans-serif">0.59</text>
+<text x="182.0" y="128.0" font-size="10.5" text-anchor="end" font-weight="normal" fill="#191919" font-family="'Noto Sans','Noto Sans Bengali',sans-serif">SYMPTOM</text>
+<rect x="191.0" y="107.0" width="44.0" height="34.0" rx="2" fill="#295fa3"><title>SYMPTOM → DIAGNOSIS: 0.88</title></rect>
+<text x="213.0" y="127.5" font-size="9" text-anchor="middle" font-weight="normal" fill="#ffffff" font-family="'Noto Sans','Noto Sans Bengali',sans-serif">0.88</text>
+<rect x="237.0" y="107.0" width="44.0" height="34.0" rx="2" fill="#0d4a96"><title>SYMPTOM → SYMPTOM: 1.00</title></rect>
+<text x="259.0" y="127.5" font-size="9" text-anchor="middle" font-weight="normal" fill="#ffffff" font-family="'Noto Sans','Noto Sans Bengali',sans-serif">1.00</text>
+<rect x="283.0" y="107.0" width="44.0" height="34.0" rx="2" fill="#124e98"><title>SYMPTOM → MEDICATION: 0.98</title></rect>
+<text x="305.0" y="127.5" font-size="9" text-anchor="middle" font-weight="normal" fill="#ffffff" font-family="'Noto Sans','Noto Sans Bengali',sans-serif">0.98</text>
+<rect x="329.0" y="107.0" width="44.0" height="34.0" rx="2" fill="#18529b"><title>SYMPTOM → DOSAGE: 0.95</title></rect>
+<text x="351.0" y="127.5" font-size="9" text-anchor="middle" font-weight="normal" fill="#ffffff" font-family="'Noto Sans','Noto Sans Bengali',sans-serif">0.95</text>
+<rect x="375.0" y="107.0" width="44.0" height="34.0" rx="2" fill="#3b6dab"><title>SYMPTOM → TEST: 0.80</title></rect>
+<text x="397.0" y="127.5" font-size="9" text-anchor="middle" font-weight="normal" fill="#ffffff" font-family="'Noto Sans','Noto Sans Bengali',sans-serif">0.80</text>
+<rect x="421.0" y="107.0" width="44.0" height="34.0" rx="2" fill="#5b85b9"><title>SYMPTOM → TEST_RESULT: 0.66</title></rect>
+<text x="443.0" y="127.5" font-size="9" text-anchor="middle" font-weight="normal" fill="#ffffff" font-family="'Noto Sans','Noto Sans Bengali',sans-serif">0.66</text>
+<rect x="467.0" y="107.0" width="44.0" height="34.0" rx="2" fill="#17519a"><title>SYMPTOM → BODY_SITE: 0.96</title></rect>
+<text x="489.0" y="127.5" font-size="9" text-anchor="middle" font-weight="normal" fill="#ffffff" font-family="'Noto Sans','Noto Sans Bengali',sans-serif">0.96</text>
+<rect x="513.0" y="107.0" width="44.0" height="34.0" rx="2" fill="#d4e0f0"><title>SYMPTOM → PROCEDURE: 0.13</title></rect>
+<text x="535.0" y="127.5" font-size="9" text-anchor="middle" font-weight="normal" fill="#191919" font-family="'Noto Sans','Noto Sans Bengali',sans-serif">0.13</text>
+<rect x="559.0" y="107.0" width="44.0" height="34.0" rx="2" fill="#0d4a96"><title>SYMPTOM → TEMPORAL: 1.00</title></rect>
+<text x="581.0" y="127.5" font-size="9" text-anchor="middle" font-weight="normal" fill="#ffffff" font-family="'Noto Sans','Noto Sans Bengali',sans-serif">1.00</text>
+<rect x="605.0" y="107.0" width="44.0" height="34.0" rx="2" fill="#6a90c0"><title>SYMPTOM → NEG_UNCERT.: 0.59</title></rect>
+<text x="627.0" y="127.5" font-size="9" text-anchor="middle" font-weight="normal" fill="#ffffff" font-family="'Noto Sans','Noto Sans Bengali',sans-serif">0.59</text>
+<text x="182.0" y="164.0" font-size="10.5" text-anchor="end" font-weight="normal" fill="#191919" font-family="'Noto Sans','Noto Sans Bengali',sans-serif">MEDICATION</text>
+<rect x="191.0" y="143.0" width="44.0" height="34.0" rx="2" fill="#295fa3"><title>MEDICATION → DIAGNOSIS: 0.88</title></rect>
+<text x="213.0" y="163.5" font-size="9" text-anchor="middle" font-weight="normal" fill="#ffffff" font-family="'Noto Sans','Noto Sans Bengali',sans-serif">0.88</text>
+<rect x="237.0" y="143.0" width="44.0" height="34.0" rx="2" fill="#0e4b96"><title>MEDICATION → SYMPTOM: 1.00</title></rect>
+<text x="259.0" y="163.5" font-size="9" text-anchor="middle" font-weight="normal" fill="#ffffff" font-family="'Noto Sans','Noto Sans Bengali',sans-serif">1.00</text>
+<rect x="283.0" y="143.0" width="44.0" height="34.0" rx="2" fill="#0d4a96"><title>MEDICATION → MEDICATION: 1.00</title></rect>
+<text x="305.0" y="163.5" font-size="9" text-anchor="middle" font-weight="normal" fill="#ffffff" font-family="'Noto Sans','Noto Sans Bengali',sans-serif">1.00</text>
+<rect x="329.0" y="143.0" width="44.0" height="34.0" rx="2" fill="#144f99"><title>MEDICATION → DOSAGE: 0.97</title></rect>
+<text x="351.0" y="163.5" font-size="9" text-anchor="middle" font-weight="normal" fill="#ffffff" font-family="'Noto Sans','Noto Sans Bengali',sans-serif">0.97</text>
+<rect x="375.0" y="143.0" width="44.0" height="34.0" rx="2" fill="#3c6dab"><title>MEDICATION → TEST: 0.80</title></rect>
+<text x="397.0" y="163.5" font-size="9" text-anchor="middle" font-weight="normal" fill="#ffffff" font-family="'Noto Sans','Noto Sans Bengali',sans-serif">0.80</text>
+<rect x="421.0" y="143.0" width="44.0" height="34.0" rx="2" fill="#5c86ba"><title>MEDICATION → TEST_RESULT: 0.65</title></rect>
+<text x="443.0" y="163.5" font-size="9" text-anchor="middle" font-weight="normal" fill="#ffffff" font-family="'Noto Sans','Noto Sans Bengali',sans-serif">0.65</text>
+<rect x="467.0" y="143.0" width="44.0" height="34.0" rx="2" fill="#16519a"><title>MEDICATION → BODY_SITE: 0.96</title></rect>
+<text x="489.0" y="163.5" font-size="9" text-anchor="middle" font-weight="normal" fill="#ffffff" font-family="'Noto Sans','Noto Sans Bengali',sans-serif">0.96</text>
+<rect x="513.0" y="143.0" width="44.0" height="34.0" rx="2" fill="#d4e0f0"><title>MEDICATION → PROCEDURE: 0.13</title></rect>
+<text x="535.0" y="163.5" font-size="9" text-anchor="middle" font-weight="normal" fill="#191919" font-family="'Noto Sans','Noto Sans Bengali',sans-serif">0.13</text>
+<rect x="559.0" y="143.0" width="44.0" height="34.0" rx="2" fill="#0d4a96"><title>MEDICATION → TEMPORAL: 1.00</title></rect>
+<text x="581.0" y="163.5" font-size="9" text-anchor="middle" font-weight="normal" fill="#ffffff" font-family="'Noto Sans','Noto Sans Bengali',sans-serif">1.00</text>
+<rect x="605.0" y="143.0" width="44.0" height="34.0" rx="2" fill="#6b91c1"><title>MEDICATION → NEG_UNCERT.: 0.59</title></rect>
+<text x="627.0" y="163.5" font-size="9" text-anchor="middle" font-weight="normal" fill="#ffffff" font-family="'Noto Sans','Noto Sans Bengali',sans-serif">0.59</text>
+<text x="182.0" y="200.0" font-size="10.5" text-anchor="end" font-weight="normal" fill="#191919" font-family="'Noto Sans','Noto Sans Bengali',sans-serif">DOSAGE</text>
+<rect x="191.0" y="179.0" width="44.0" height="34.0" rx="2" fill="#285ea2"><title>DOSAGE → DIAGNOSIS: 0.88</title></rect>
+<text x="213.0" y="199.5" font-size="9" text-anchor="middle" font-weight="normal" fill="#ffffff" font-family="'Noto Sans','Noto Sans Bengali',sans-serif">0.88</text>
+<rect x="237.0" y="179.0" width="44.0" height="34.0" rx="2" fill="#0e4b96"><title>DOSAGE → SYMPTOM: 1.00</title></rect>
+<text x="259.0" y="199.5" font-size="9" text-anchor="middle" font-weight="normal" fill="#ffffff" font-family="'Noto Sans','Noto Sans Bengali',sans-serif">1.00</text>
+<rect x="283.0" y="179.0" width="44.0" height="34.0" rx="2" fill="#0e4a96"><title>DOSAGE → MEDICATION: 1.00</title></rect>
+<text x="305.0" y="199.5" font-size="9" text-anchor="middle" font-weight="normal" fill="#ffffff" font-family="'Noto Sans','Noto Sans Bengali',sans-serif">1.00</text>
+<rect x="329.0" y="179.0" width="44.0" height="34.0" rx="2" fill="#0d4a96"><title>DOSAGE → DOSAGE: 1.00</title></rect>
+<text x="351.0" y="199.5" font-size="9" text-anchor="middle" font-weight="normal" fill="#ffffff" font-family="'Noto Sans','Noto Sans Bengali',sans-serif">1.00</text>
+<rect x="375.0" y="179.0" width="44.0" height="34.0" rx="2" fill="#3d6eac"><title>DOSAGE → TEST: 0.79</title></rect>
+<text x="397.0" y="199.5" font-size="9" text-anchor="middle" font-weight="normal" fill="#ffffff" font-family="'Noto Sans','Noto Sans Bengali',sans-serif">0.79</text>
+<rect x="421.0" y="179.0" width="44.0" height="34.0" rx="2" fill="#5e87bb"><title>DOSAGE → TEST_RESULT: 0.64</title></rect>
+<text x="443.0" y="199.5" font-size="9" text-anchor="middle" font-weight="normal" fill="#ffffff" font-family="'Noto Sans','Noto Sans Bengali',sans-serif">0.64</text>
+<rect x="467.0" y="179.0" width="44.0" height="34.0" rx="2" fill="#15509a"><title>DOSAGE → BODY_SITE: 0.97</title></rect>
+<text x="489.0" y="199.5" font-size="9" text-anchor="middle" font-weight="normal" fill="#ffffff" font-family="'Noto Sans','Noto Sans Bengali',sans-serif">0.97</text>
+<rect x="513.0" y="179.0" width="44.0" height="34.0" rx="2" fill="#d3e0f0"><title>DOSAGE → PROCEDURE: 0.13</title></rect>
+<text x="535.0" y="199.5" font-size="9" text-anchor="middle" font-weight="normal" fill="#191919" font-family="'Noto Sans','Noto Sans Bengali',sans-serif">0.13</text>
+<rect x="559.0" y="179.0" width="44.0" height="34.0" rx="2" fill="#0d4a96"><title>DOSAGE → TEMPORAL: 1.00</title></rect>
+<text x="581.0" y="199.5" font-size="9" text-anchor="middle" font-weight="normal" fill="#ffffff" font-family="'Noto Sans','Noto Sans Bengali',sans-serif">1.00</text>
+<rect x="605.0" y="179.0" width="44.0" height="34.0" rx="2" fill="#6a90c0"><title>DOSAGE → NEG_UNCERT.: 0.59</title></rect>
+<text x="627.0" y="199.5" font-size="9" text-anchor="middle" font-weight="normal" fill="#ffffff" font-family="'Noto Sans','Noto Sans Bengali',sans-serif">0.59</text>
+<text x="182.0" y="236.0" font-size="10.5" text-anchor="end" font-weight="normal" fill="#191919" font-family="'Noto Sans','Noto Sans Bengali',sans-serif">TEST</text>
+<rect x="191.0" y="215.0" width="44.0" height="34.0" rx="2" fill="#2a60a3"><title>TEST → DIAGNOSIS: 0.87</title></rect>
+<text x="213.0" y="235.5" font-size="9" text-anchor="middle" font-weight="normal" fill="#ffffff" font-family="'Noto Sans','Noto Sans Bengali',sans-serif">0.87</text>
+<rect x="237.0" y="215.0" width="44.0" height="34.0" rx="2" fill="#0e4b96"><title>TEST → SYMPTOM: 1.00</title></rect>
+<text x="259.0" y="235.5" font-size="9" text-anchor="middle" font-weight="normal" fill="#ffffff" font-family="'Noto Sans','Noto Sans Bengali',sans-serif">1.00</text>
+<rect x="283.0" y="215.0" width="44.0" height="34.0" rx="2" fill="#134e99"><title>TEST → MEDICATION: 0.97</title></rect>
+<text x="305.0" y="235.5" font-size="9" text-anchor="middle" font-weight="normal" fill="#ffffff" font-family="'Noto Sans','Noto Sans Bengali',sans-serif">0.97</text>
+<rect x="329.0" y="215.0" width="44.0" height="34.0" rx="2" fill="#1a549c"><title>TEST → DOSAGE: 0.94</title></rect>
+<text x="351.0" y="235.5" font-size="9" text-anchor="middle" font-weight="normal" fill="#ffffff" font-family="'Noto Sans','Noto Sans Bengali',sans-serif">0.94</text>
+<rect x="375.0" y="215.0" width="44.0" height="34.0" rx="2" fill="#0d4a96"><title>TEST → TEST: 1.00</title></rect>
+<text x="397.0" y="235.5" font-size="9" text-anchor="middle" font-weight="normal" fill="#ffffff" font-family="'Noto Sans','Noto Sans Bengali',sans-serif">1.00</text>
+<rect x="421.0" y="215.0" width="44.0" height="34.0" rx="2" fill="#3a6caa"><title>TEST → TEST_RESULT: 0.80</title></rect>
+<text x="443.0" y="235.5" font-size="9" text-anchor="middle" font-weight="normal" fill="#ffffff" font-family="'Noto Sans','Noto Sans Bengali',sans-serif">0.80</text>
+<rect x="467.0" y="215.0" width="44.0" height="34.0" rx="2" fill="#18529b"><title>TEST → BODY_SITE: 0.95</title></rect>
+<text x="489.0" y="235.5" font-size="9" text-anchor="middle" font-weight="normal" fill="#ffffff" font-family="'Noto Sans','Noto Sans Bengali',sans-serif">0.95</text>
+<rect x="513.0" y="215.0" width="44.0" height="34.0" rx="2" fill="#d5e1f0"><title>TEST → PROCEDURE: 0.12</title></rect>
+<text x="535.0" y="235.5" font-size="9" text-anchor="middle" font-weight="normal" fill="#191919" font-family="'Noto Sans','Noto Sans Bengali',sans-serif">0.12</text>
+<rect x="559.0" y="215.0" width="44.0" height="34.0" rx="2" fill="#0d4a96"><title>TEST → TEMPORAL: 1.00</title></rect>
+<text x="581.0" y="235.5" font-size="9" text-anchor="middle" font-weight="normal" fill="#ffffff" font-family="'Noto Sans','Noto Sans Bengali',sans-serif">1.00</text>
+<rect x="605.0" y="215.0" width="44.0" height="34.0" rx="2" fill="#6990c0"><title>TEST → NEG_UNCERT.: 0.60</title></rect>
+<text x="627.0" y="235.5" font-size="9" text-anchor="middle" font-weight="normal" fill="#ffffff" font-family="'Noto Sans','Noto Sans Bengali',sans-serif">0.60</text>
+<text x="182.0" y="272.0" font-size="10.5" text-anchor="end" font-weight="normal" fill="#191919" font-family="'Noto Sans','Noto Sans Bengali',sans-serif">TEST_RESULT</text>
+<rect x="191.0" y="251.0" width="44.0" height="34.0" rx="2" fill="#2e63a5"><title>TEST_RESULT → DIAGNOSIS: 0.85</title></rect>
+<text x="213.0" y="271.5" font-size="9" text-anchor="middle" font-weight="normal" fill="#ffffff" font-family="'Noto Sans','Noto Sans Bengali',sans-serif">0.85</text>
+<rect x="237.0" y="251.0" width="44.0" height="34.0" rx="2" fill="#0e4b96"><title>TEST_RESULT → SYMPTOM: 1.00</title></rect>
+<text x="259.0" y="271.5" font-size="9" text-anchor="middle" font-weight="normal" fill="#ffffff" font-family="'Noto Sans','Noto Sans Bengali',sans-serif">1.00</text>
+<rect x="283.0" y="251.0" width="44.0" height="34.0" rx="2" fill="#144f99"><title>TEST_RESULT → MEDICATION: 0.97</title></rect>
+<text x="305.0" y="271.5" font-size="9" text-anchor="middle" font-weight="normal" fill="#ffffff" font-family="'Noto Sans','Noto Sans Bengali',sans-serif">0.97</text>
+<rect x="329.0" y="251.0" width="44.0" height="34.0" rx="2" fill="#1c559d"><title>TEST_RESULT → DOSAGE: 0.93</title></rect>
+<text x="351.0" y="271.5" font-size="9" text-anchor="middle" font-weight="normal" fill="#ffffff" font-family="'Noto Sans','Noto Sans Bengali',sans-serif">0.93</text>
+<rect x="375.0" y="251.0" width="44.0" height="34.0" rx="2" fill="#124e98"><title>TEST_RESULT → TEST: 0.98</title></rect>
+<text x="397.0" y="271.5" font-size="9" text-anchor="middle" font-weight="normal" fill="#ffffff" font-family="'Noto Sans','Noto Sans Bengali',sans-serif">0.98</text>
+<rect x="421.0" y="251.0" width="44.0" height="34.0" rx="2" fill="#0d4a96"><title>TEST_RESULT → TEST_RESULT: 1.00</title></rect>
+<text x="443.0" y="271.5" font-size="9" text-anchor="middle" font-weight="normal" fill="#ffffff" font-family="'Noto Sans','Noto Sans Bengali',sans-serif">1.00</text>
+<rect x="467.0" y="251.0" width="44.0" height="34.0" rx="2" fill="#18539b"><title>TEST_RESULT → BODY_SITE: 0.95</title></rect>
+<text x="489.0" y="271.5" font-size="9" text-anchor="middle" font-weight="normal" fill="#ffffff" font-family="'Noto Sans','Noto Sans Bengali',sans-serif">0.95</text>
+<rect x="513.0" y="251.0" width="44.0" height="34.0" rx="2" fill="#dce7f4"><title>TEST_RESULT → PROCEDURE: 0.09</title></rect>
+<text x="535.0" y="271.5" font-size="9" text-anchor="middle" font-weight="normal" fill="#191919" font-family="'Noto Sans','Noto Sans Bengali',sans-serif">0.09</text>
+<rect x="559.0" y="251.0" width="44.0" height="34.0" rx="2" fill="#0d4a96"><title>TEST_RESULT → TEMPORAL: 1.00</title></rect>
+<text x="581.0" y="271.5" font-size="9" text-anchor="middle" font-weight="normal" fill="#ffffff" font-family="'Noto Sans','Noto Sans Bengali',sans-serif">1.00</text>
+<rect x="605.0" y="251.0" width="44.0" height="34.0" rx="2" fill="#6d92c1"><title>TEST_RESULT → NEG_UNCERT.: 0.58</title></rect>
+<text x="627.0" y="271.5" font-size="9" text-anchor="middle" font-weight="normal" fill="#ffffff" font-family="'Noto Sans','Noto Sans Bengali',sans-serif">0.58</text>
+<text x="182.0" y="308.0" font-size="10.5" text-anchor="end" font-weight="normal" fill="#191919" font-family="'Noto Sans','Noto Sans Bengali',sans-serif">BODY_SITE</text>
+<rect x="191.0" y="287.0" width="44.0" height="34.0" rx="2" fill="#295fa3"><title>BODY_SITE → DIAGNOSIS: 0.88</title></rect>
+<text x="213.0" y="307.5" font-size="9" text-anchor="middle" font-weight="normal" fill="#ffffff" font-family="'Noto Sans','Noto Sans Bengali',sans-serif">0.88</text>
+<rect x="237.0" y="287.0" width="44.0" height="34.0" rx="2" fill="#0d4a96"><title>BODY_SITE → SYMPTOM: 1.00</title></rect>
+<text x="259.0" y="307.5" font-size="9" text-anchor="middle" font-weight="normal" fill="#ffffff" font-family="'Noto Sans','Noto Sans Bengali',sans-serif">1.00</text>
+<rect x="283.0" y="287.0" width="44.0" height="34.0" rx="2" fill="#114d98"><title>BODY_SITE → MEDICATION: 0.98</title></rect>
+<text x="305.0" y="307.5" font-size="9" text-anchor="middle" font-weight="normal" fill="#ffffff" font-family="'Noto Sans','Noto Sans Bengali',sans-serif">0.98</text>
+<rect x="329.0" y="287.0" width="44.0" height="34.0" rx="2" fill="#16519a"><title>BODY_SITE → DOSAGE: 0.96</title></rect>
+<text x="351.0" y="307.5" font-size="9" text-anchor="middle" font-weight="normal" fill="#ffffff" font-family="'Noto Sans','Noto Sans Bengali',sans-serif">0.96</text>
+<rect x="375.0" y="287.0" width="44.0" height="34.0" rx="2" fill="#3c6dab"><title>BODY_SITE → TEST: 0.79</title></rect>
+<text x="397.0" y="307.5" font-size="9" text-anchor="middle" font-weight="normal" fill="#ffffff" font-family="'Noto Sans','Noto Sans Bengali',sans-serif">0.79</text>
+<rect x="421.0" y="287.0" width="44.0" height="34.0" rx="2" fill="#5c86ba"><title>BODY_SITE → TEST_RESULT: 0.65</title></rect>
+<text x="443.0" y="307.5" font-size="9" text-anchor="middle" font-weight="normal" fill="#ffffff" font-family="'Noto Sans','Noto Sans Bengali',sans-serif">0.65</text>
+<rect x="467.0" y="287.0" width="44.0" height="34.0" rx="2" fill="#0d4a96"><title>BODY_SITE → BODY_SITE: 1.00</title></rect>
+<text x="489.0" y="307.5" font-size="9" text-anchor="middle" font-weight="normal" fill="#ffffff" font-family="'Noto Sans','Noto Sans Bengali',sans-serif">1.00</text>
+<rect x="513.0" y="287.0" width="44.0" height="34.0" rx="2" fill="#d6e2f1"><title>BODY_SITE → PROCEDURE: 0.12</title></rect>
+<text x="535.0" y="307.5" font-size="9" text-anchor="middle" font-weight="normal" fill="#191919" font-family="'Noto Sans','Noto Sans Bengali',sans-serif">0.12</text>
+<rect x="559.0" y="287.0" width="44.0" height="34.0" rx="2" fill="#0d4a96"><title>BODY_SITE → TEMPORAL: 1.00</title></rect>
+<text x="581.0" y="307.5" font-size="9" text-anchor="middle" font-weight="normal" fill="#ffffff" font-family="'Noto Sans','Noto Sans Bengali',sans-serif">1.00</text>
+<rect x="605.0" y="287.0" width="44.0" height="34.0" rx="2" fill="#6a90c0"><title>BODY_SITE → NEG_UNCERT.: 0.59</title></rect>
+<text x="627.0" y="307.5" font-size="9" text-anchor="middle" font-weight="normal" fill="#ffffff" font-family="'Noto Sans','Noto Sans Bengali',sans-serif">0.59</text>
+<text x="182.0" y="344.0" font-size="10.5" text-anchor="end" font-weight="normal" fill="#191919" font-family="'Noto Sans','Noto Sans Bengali',sans-serif">PROCEDURE</text>
+<rect x="191.0" y="323.0" width="44.0" height="34.0" rx="2" fill="#1f589e"><title>PROCEDURE → DIAGNOSIS: 0.92</title></rect>
+<text x="213.0" y="343.5" font-size="9" text-anchor="middle" font-weight="normal" fill="#ffffff" font-family="'Noto Sans','Noto Sans Bengali',sans-serif">0.92</text>
+<rect x="237.0" y="323.0" width="44.0" height="34.0" rx="2" fill="#0e4b96"><title>PROCEDURE → SYMPTOM: 1.00</title></rect>
+<text x="259.0" y="343.5" font-size="9" text-anchor="middle" font-weight="normal" fill="#ffffff" font-family="'Noto Sans','Noto Sans Bengali',sans-serif">1.00</text>
+<rect x="283.0" y="323.0" width="44.0" height="34.0" rx="2" fill="#0d4a96"><title>PROCEDURE → MEDICATION: 1.00</title></rect>
+<text x="305.0" y="343.5" font-size="9" text-anchor="middle" font-weight="normal" fill="#ffffff" font-family="'Noto Sans','Noto Sans Bengali',sans-serif">1.00</text>
+<rect x="329.0" y="323.0" width="44.0" height="34.0" rx="2" fill="#104c97"><title>PROCEDURE → DOSAGE: 0.99</title></rect>
+<text x="351.0" y="343.5" font-size="9" text-anchor="middle" font-weight="normal" fill="#ffffff" font-family="'Noto Sans','Noto Sans Bengali',sans-serif">0.99</text>
+<rect x="375.0" y="323.0" width="44.0" height="34.0" rx="2" fill="#3d6eac"><title>PROCEDURE → TEST: 0.79</title></rect>
+<text x="397.0" y="343.5" font-size="9" text-anchor="middle" font-weight="normal" fill="#ffffff" font-family="'Noto Sans','Noto Sans Bengali',sans-serif">0.79</text>
+<rect x="421.0" y="323.0" width="44.0" height="34.0" rx="2" fill="#86a5cd"><title>PROCEDURE → TEST_RESULT: 0.47</title></rect>
+<text x="443.0" y="343.5" font-size="9" text-anchor="middle" font-weight="normal" fill="#191919" font-family="'Noto Sans','Noto Sans Bengali',sans-serif">0.47</text>
+<rect x="467.0" y="323.0" width="44.0" height="34.0" rx="2" fill="#265da1"><title>PROCEDURE → BODY_SITE: 0.89</title></rect>
+<text x="489.0" y="343.5" font-size="9" text-anchor="middle" font-weight="normal" fill="#ffffff" font-family="'Noto Sans','Noto Sans Bengali',sans-serif">0.89</text>
+<rect x="513.0" y="323.0" width="44.0" height="34.0" rx="2" fill="#0d4a96"><title>PROCEDURE → PROCEDURE: 1.00</title></rect>
+<text x="535.0" y="343.5" font-size="9" text-anchor="middle" font-weight="normal" fill="#ffffff" font-family="'Noto Sans','Noto Sans Bengali',sans-serif">1.00</text>
+<rect x="559.0" y="323.0" width="44.0" height="34.0" rx="2" fill="#0d4a96"><title>PROCEDURE → TEMPORAL: 1.00</title></rect>
+<text x="581.0" y="343.5" font-size="9" text-anchor="middle" font-weight="normal" fill="#ffffff" font-family="'Noto Sans','Noto Sans Bengali',sans-serif">1.00</text>
+<rect x="605.0" y="323.0" width="44.0" height="34.0" rx="2" fill="#688fbf"><title>PROCEDURE → NEG_UNCERT.: 0.60</title></rect>
+<text x="627.0" y="343.5" font-size="9" text-anchor="middle" font-weight="normal" fill="#ffffff" font-family="'Noto Sans','Noto Sans Bengali',sans-serif">0.60</text>
+<text x="182.0" y="380.0" font-size="10.5" text-anchor="end" font-weight="normal" fill="#191919" font-family="'Noto Sans','Noto Sans Bengali',sans-serif">TEMPORAL</text>
+<rect x="191.0" y="359.0" width="44.0" height="34.0" rx="2" fill="#295fa2"><title>TEMPORAL → DIAGNOSIS: 0.88</title></rect>
+<text x="213.0" y="379.5" font-size="9" text-anchor="middle" font-weight="normal" fill="#ffffff" font-family="'Noto Sans','Noto Sans Bengali',sans-serif">0.88</text>
+<rect x="237.0" y="359.0" width="44.0" height="34.0" rx="2" fill="#0e4b96"><title>TEMPORAL → SYMPTOM: 1.00</title></rect>
+<text x="259.0" y="379.5" font-size="9" text-anchor="middle" font-weight="normal" fill="#ffffff" font-family="'Noto Sans','Noto Sans Bengali',sans-serif">1.00</text>
+<rect x="283.0" y="359.0" width="44.0" height="34.0" rx="2" fill="#124e98"><title>TEMPORAL → MEDICATION: 0.98</title></rect>
+<text x="305.0" y="379.5" font-size="9" text-anchor="middle" font-weight="normal" fill="#ffffff" font-family="'Noto Sans','Noto Sans Bengali',sans-serif">0.98</text>
+<rect x="329.0" y="359.0" width="44.0" height="34.0" rx="2" fill="#18529b"><title>TEMPORAL → DOSAGE: 0.95</title></rect>
+<text x="351.0" y="379.5" font-size="9" text-anchor="middle" font-weight="normal" fill="#ffffff" font-family="'Noto Sans','Noto Sans Bengali',sans-serif">0.95</text>
+<rect x="375.0" y="359.0" width="44.0" height="34.0" rx="2" fill="#3b6dab"><title>TEMPORAL → TEST: 0.80</title></rect>
+<text x="397.0" y="379.5" font-size="9" text-anchor="middle" font-weight="normal" fill="#ffffff" font-family="'Noto Sans','Noto Sans Bengali',sans-serif">0.80</text>
+<rect x="421.0" y="359.0" width="44.0" height="34.0" rx="2" fill="#5b85b9"><title>TEMPORAL → TEST_RESULT: 0.66</title></rect>
+<text x="443.0" y="379.5" font-size="9" text-anchor="middle" font-weight="normal" fill="#ffffff" font-family="'Noto Sans','Noto Sans Bengali',sans-serif">0.66</text>
+<rect x="467.0" y="359.0" width="44.0" height="34.0" rx="2" fill="#17519a"><title>TEMPORAL → BODY_SITE: 0.96</title></rect>
+<text x="489.0" y="379.5" font-size="9" text-anchor="middle" font-weight="normal" fill="#ffffff" font-family="'Noto Sans','Noto Sans Bengali',sans-serif">0.96</text>
+<rect x="513.0" y="359.0" width="44.0" height="34.0" rx="2" fill="#d4e0f0"><title>TEMPORAL → PROCEDURE: 0.13</title></rect>
+<text x="535.0" y="379.5" font-size="9" text-anchor="middle" font-weight="normal" fill="#191919" font-family="'Noto Sans','Noto Sans Bengali',sans-serif">0.13</text>
+<rect x="559.0" y="359.0" width="44.0" height="34.0" rx="2" fill="#0d4a96"><title>TEMPORAL → TEMPORAL: 1.00</title></rect>
+<text x="581.0" y="379.5" font-size="9" text-anchor="middle" font-weight="normal" fill="#ffffff" font-family="'Noto Sans','Noto Sans Bengali',sans-serif">1.00</text>
+<rect x="605.0" y="359.0" width="44.0" height="34.0" rx="2" fill="#6a90c0"><title>TEMPORAL → NEG_UNCERT.: 0.59</title></rect>
+<text x="627.0" y="379.5" font-size="9" text-anchor="middle" font-weight="normal" fill="#ffffff" font-family="'Noto Sans','Noto Sans Bengali',sans-serif">0.59</text>
+<text x="182.0" y="416.0" font-size="10.5" text-anchor="end" font-weight="normal" fill="#191919" font-family="'Noto Sans','Noto Sans Bengali',sans-serif">NEG_UNCERT.</text>
+<rect x="191.0" y="395.0" width="44.0" height="34.0" rx="2" fill="#275ea2"><title>NEG_UNCERT. → DIAGNOSIS: 0.88</title></rect>
+<text x="213.0" y="415.5" font-size="9" text-anchor="middle" font-weight="normal" fill="#ffffff" font-family="'Noto Sans','Noto Sans Bengali',sans-serif">0.88</text>
+<rect x="237.0" y="395.0" width="44.0" height="34.0" rx="2" fill="#0d4a96"><title>NEG_UNCERT. → SYMPTOM: 1.00</title></rect>
+<text x="259.0" y="415.5" font-size="9" text-anchor="middle" font-weight="normal" fill="#ffffff" font-family="'Noto Sans','Noto Sans Bengali',sans-serif">1.00</text>
+<rect x="283.0" y="395.0" width="44.0" height="34.0" rx="2" fill="#134f99"><title>NEG_UNCERT. → MEDICATION: 0.97</title></rect>
+<text x="305.0" y="415.5" font-size="9" text-anchor="middle" font-weight="normal" fill="#ffffff" font-family="'Noto Sans','Noto Sans Bengali',sans-serif">0.97</text>
+<rect x="329.0" y="395.0" width="44.0" height="34.0" rx="2" fill="#16519a"><title>NEG_UNCERT. → DOSAGE: 0.96</title></rect>
+<text x="351.0" y="415.5" font-size="9" text-anchor="middle" font-weight="normal" fill="#ffffff" font-family="'Noto Sans','Noto Sans Bengali',sans-serif">0.96</text>
+<rect x="375.0" y="395.0" width="44.0" height="34.0" rx="2" fill="#396baa"><title>NEG_UNCERT. → TEST: 0.81</title></rect>
+<text x="397.0" y="415.5" font-size="9" text-anchor="middle" font-weight="normal" fill="#ffffff" font-family="'Noto Sans','Noto Sans Bengali',sans-serif">0.81</text>
+<rect x="421.0" y="395.0" width="44.0" height="34.0" rx="2" fill="#5e87bb"><title>NEG_UNCERT. → TEST_RESULT: 0.64</title></rect>
+<text x="443.0" y="415.5" font-size="9" text-anchor="middle" font-weight="normal" fill="#ffffff" font-family="'Noto Sans','Noto Sans Bengali',sans-serif">0.64</text>
+<rect x="467.0" y="395.0" width="44.0" height="34.0" rx="2" fill="#16519a"><title>NEG_UNCERT. → BODY_SITE: 0.96</title></rect>
+<text x="489.0" y="415.5" font-size="9" text-anchor="middle" font-weight="normal" fill="#ffffff" font-family="'Noto Sans','Noto Sans Bengali',sans-serif">0.96</text>
+<rect x="513.0" y="395.0" width="44.0" height="34.0" rx="2" fill="#d4e0f0"><title>NEG_UNCERT. → PROCEDURE: 0.13</title></rect>
+<text x="535.0" y="415.5" font-size="9" text-anchor="middle" font-weight="normal" fill="#191919" font-family="'Noto Sans','Noto Sans Bengali',sans-serif">0.13</text>
+<rect x="559.0" y="395.0" width="44.0" height="34.0" rx="2" fill="#0d4a96"><title>NEG_UNCERT. → TEMPORAL: 1.00</title></rect>
+<text x="581.0" y="415.5" font-size="9" text-anchor="middle" font-weight="normal" fill="#ffffff" font-family="'Noto Sans','Noto Sans Bengali',sans-serif">1.00</text>
+<rect x="605.0" y="395.0" width="44.0" height="34.0" rx="2" fill="#0d4a96"><title>NEG_UNCERT. → NEG_UNCERT.: 1.00</title></rect>
+<text x="627.0" y="415.5" font-size="9" text-anchor="middle" font-weight="normal" fill="#ffffff" font-family="'Noto Sans','Noto Sans Bengali',sans-serif">1.00</text>
+<text x="216.0" y="440.0" font-size="10.5" text-anchor="end" font-weight="normal" fill="#191919" font-family="'Noto Sans','Noto Sans Bengali',sans-serif" transform="rotate(-40 216.0 440.0)">DIAGNOSIS</text>
+<text x="262.0" y="440.0" font-size="10.5" text-anchor="end" font-weight="normal" fill="#191919" font-family="'Noto Sans','Noto Sans Bengali',sans-serif" transform="rotate(-40 262.0 440.0)">SYMPTOM</text>
+<text x="308.0" y="440.0" font-size="10.5" text-anchor="end" font-weight="normal" fill="#191919" font-family="'Noto Sans','Noto Sans Bengali',sans-serif" transform="rotate(-40 308.0 440.0)">MEDICATION</text>
+<text x="354.0" y="440.0" font-size="10.5" text-anchor="end" font-weight="normal" fill="#191919" font-family="'Noto Sans','Noto Sans Bengali',sans-serif" transform="rotate(-40 354.0 440.0)">DOSAGE</text>
+<text x="400.0" y="440.0" font-size="10.5" text-anchor="end" font-weight="normal" fill="#191919" font-family="'Noto Sans','Noto Sans Bengali',sans-serif" transform="rotate(-40 400.0 440.0)">TEST</text>
+<text x="446.0" y="440.0" font-size="10.5" text-anchor="end" font-weight="normal" fill="#191919" font-family="'Noto Sans','Noto Sans Bengali',sans-serif" transform="rotate(-40 446.0 440.0)">TEST_RESULT</text>
+<text x="492.0" y="440.0" font-size="10.5" text-anchor="end" font-weight="normal" fill="#191919" font-family="'Noto Sans','Noto Sans Bengali',sans-serif" transform="rotate(-40 492.0 440.0)">BODY_SITE</text>
+<text x="538.0" y="440.0" font-size="10.5" text-anchor="end" font-weight="normal" fill="#191919" font-family="'Noto Sans','Noto Sans Bengali',sans-serif" transform="rotate(-40 538.0 440.0)">PROCEDURE</text>
+<text x="584.0" y="440.0" font-size="10.5" text-anchor="end" font-weight="normal" fill="#191919" font-family="'Noto Sans','Noto Sans Bengali',sans-serif" transform="rotate(-40 584.0 440.0)">TEMPORAL</text>
+<text x="630.0" y="440.0" font-size="10.5" text-anchor="end" font-weight="normal" fill="#191919" font-family="'Noto Sans','Noto Sans Bengali',sans-serif" transform="rotate(-40 630.0 440.0)">NEG_UNCERT.</text>
+<text x="420.0" y="550.0" font-size="12" text-anchor="middle" font-weight="bold" fill="#191919" font-family="'Noto Sans','Noto Sans Bengali',sans-serif">Entity type B (also present in the note)</text>
+<text x="16.0" y="250.0" font-size="12" text-anchor="middle" font-weight="bold" fill="#191919" font-family="'Noto Sans','Noto Sans Bengali',sans-serif" transform="rotate(-90 16.0 250.0)">Entity type A (present in the note)</text>
+<rect x="680" y="70.0" width="14" height="7.8" fill="#0d4a96"/>
+<rect x="680" y="77.2" width="14" height="7.8" fill="#124e98"/>
+<rect x="680" y="84.4" width="14" height="7.8" fill="#16519a"/>
+<rect x="680" y="91.6" width="14" height="7.8" fill="#1b559c"/>
+<rect x="680" y="98.8" width="14" height="7.8" fill="#20589e"/>
+<rect x="680" y="106.0" width="14" height="7.8" fill="#245ca1"/>
+<rect x="680" y="113.2" width="14" height="7.8" fill="#295fa3"/>
+<rect x="680" y="120.4" width="14" height="7.8" fill="#2e63a5"/>
+<rect x="680" y="127.6" width="14" height="7.8" fill="#3266a7"/>
+<rect x="680" y="134.8" width="14" height="7.8" fill="#376aa9"/>
+<rect x="680" y="142.0" width="14" height="7.8" fill="#3c6dab"/>
+<rect x="680" y="149.2" width="14" height="7.8" fill="#4071ad"/>
+<rect x="680" y="156.4" width="14" height="7.8" fill="#4574af"/>
+<rect x="680" y="163.6" width="14" height="7.8" fill="#4978b1"/>
+<rect x="680" y="170.8" width="14" height="7.8" fill="#4e7bb3"/>
+<rect x="680" y="178.0" width="14" height="7.8" fill="#537fb6"/>
+<rect x="680" y="185.2" width="14" height="7.8" fill="#5782b8"/>
+<rect x="680" y="192.4" width="14" height="7.8" fill="#5c86ba"/>
+<rect x="680" y="199.6" width="14" height="7.8" fill="#6189bc"/>
+<rect x="680" y="206.8" width="14" height="7.8" fill="#658dbe"/>
+<rect x="680" y="214.0" width="14" height="7.8" fill="#6a90c0"/>
+<rect x="680" y="221.2" width="14" height="7.8" fill="#6f94c2"/>
+<rect x="680" y="228.4" width="14" height="7.8" fill="#7397c4"/>
+<rect x="680" y="235.6" width="14" height="7.8" fill="#789bc6"/>
+<rect x="680" y="242.8" width="14" height="7.8" fill="#7d9ec8"/>
+<rect x="680" y="250.0" width="14" height="7.8" fill="#81a2cb"/>
+<rect x="680" y="257.2" width="14" height="7.8" fill="#86a5cd"/>
+<rect x="680" y="264.4" width="14" height="7.8" fill="#8ba9cf"/>
+<rect x="680" y="271.6" width="14" height="7.8" fill="#8facd1"/>
+<rect x="680" y="278.8" width="14" height="7.8" fill="#94b0d3"/>
+<rect x="680" y="286.0" width="14" height="7.8" fill="#99b3d5"/>
+<rect x="680" y="293.2" width="14" height="7.8" fill="#9db7d7"/>
+<rect x="680" y="300.4" width="14" height="7.8" fill="#a2bad9"/>
+<rect x="680" y="307.6" width="14" height="7.8" fill="#a7bedb"/>
+<rect x="680" y="314.8" width="14" height="7.8" fill="#abc1dd"/>
+<rect x="680" y="322.0" width="14" height="7.8" fill="#b0c5e0"/>
+<rect x="680" y="329.2" width="14" height="7.8" fill="#b5c8e2"/>
+<rect x="680" y="336.4" width="14" height="7.8" fill="#b9cce4"/>
+<rect x="680" y="343.6" width="14" height="7.8" fill="#becfe6"/>
+<rect x="680" y="350.8" width="14" height="7.8" fill="#c2d3e8"/>
+<rect x="680" y="358.0" width="14" height="7.8" fill="#c7d6ea"/>
+<rect x="680" y="365.2" width="14" height="7.8" fill="#ccdaec"/>
+<rect x="680" y="372.4" width="14" height="7.8" fill="#d0ddee"/>
+<rect x="680" y="379.6" width="14" height="7.8" fill="#d5e1f0"/>
+<rect x="680" y="386.8" width="14" height="7.8" fill="#dae4f2"/>
+<rect x="680" y="394.0" width="14" height="7.8" fill="#dee8f5"/>
+<rect x="680" y="401.2" width="14" height="7.8" fill="#e3ebf7"/>
+<rect x="680" y="408.4" width="14" height="7.8" fill="#e8eff9"/>
+<rect x="680" y="415.6" width="14" height="7.8" fill="#ecf2fb"/>
+<rect x="680" y="422.8" width="14" height="7.8" fill="#f1f6fd"/>
+<text x="700.0" y="434.0" font-size="10" text-anchor="start" font-weight="normal" fill="#5b5b5b" font-family="'Noto Sans','Noto Sans Bengali',sans-serif">0</text>
+<text x="700.0" y="254.0" font-size="10" text-anchor="start" font-weight="normal" fill="#5b5b5b" font-family="'Noto Sans','Noto Sans Bengali',sans-serif">0.5</text>
+<text x="700.0" y="74.0" font-size="10" text-anchor="start" font-weight="normal" fill="#5b5b5b" font-family="'Noto Sans','Noto Sans Bengali',sans-serif">1</text>
+<text x="742.0" y="250.0" font-size="10.5" text-anchor="middle" font-weight="normal" fill="#191919" font-family="'Noto Sans','Noto Sans Bengali',sans-serif" transform="rotate(-90 742.0 250.0)">P(B present | A present)</text>
+</svg>

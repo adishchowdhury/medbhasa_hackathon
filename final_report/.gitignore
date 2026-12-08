@@ -1,2 +1,3 @@
 out/_*.html
 __pycache__/
+out/slides/

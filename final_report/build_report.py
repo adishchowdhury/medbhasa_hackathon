@@ -15,6 +15,7 @@ from pathlib import Path
 import pandas as pd
 
 import architecture
+import proof
 from charts import AQUA, BLUE, ORANGE, esc, hbar, lines, vbar
 
 HERE = Path(__file__).resolve().parent
@@ -196,6 +197,18 @@ figs["rag"] = figure(vbar(
     "fig_rag_matches",
     "<b>Figure 9.</b> Size of the answer set for each of the 30 released queries in both knowledge-base settings.")
 
+map_svg, map_sil = proof.cluster_map_svg()
+figs["map"] = figure(map_svg, "fig_cluster_map",
+    "<b>Figure 8.</b> Every released note as a point in the first two principal components of its 64-d entity representation. "
+    "The coloured groups are tight and well separated, which is what the silhouette of 0.777 measures.")
+figs["len"] = figure(proof.note_length_svg(), "fig_note_length",
+    "<b>Figure 2.</b> Our corpus mixes very short informal notes with ~60–100-token structured notes; the released notes are all structured and longer.")
+figs["cooc"] = figure(proof.cooccurrence_svg(), "fig_entity_cooccurrence",
+    "<b>Figure 2.</b> Entity-type co-occurrence in the predicted entities. For example, notes with MEDICATION almost always also contain DOSAGE, "
+    "the footprint of prescription templates.")
+figs["dxmed"] = figure(proof.dx_med_svg(), "fig_dx_medication_pairs",
+    "<b>Figure 2.</b> Diagnosis → medication relations recovered from the NER output (Bengali labels, verbatim predicted surface forms).")
+
 # ============================================================================ architecture
 arch_svg = architecture.build()
 (DST / "MedBhasha_JUSL_Health_Home_architecture.svg").write_text(embed_fonts(arch_svg), encoding="utf-8")
@@ -291,6 +304,38 @@ examples = "".join([
     answer_block("q27", rag, "Default KB", max_patients=2),
 ])
 
+# ============================================================================ appendix data
+NB_SPEC = [
+    (4, "Stage 1 · loading the team's annotated corpus", {}),
+    (6, "Stage 1 · gold annotations of corpus notes (two of three shown)", {"md_limit": 2, "md_chars": 520}),
+    (10, "Stage 1 · official validate.py on the corpus", {"out_lines": 12}),
+    (12, "Stage 2 · deterministic tokenizer (same for annotation, training and inference)", {"out_lines": 12}),
+    (19, "Stage 3 · 5-fold cross-validation, random and domain-held-out, with ablations (≈ 6 min run)", {}),
+    (20, "Stage 3 · per-entity-type scores (domain-held-out)", {}),
+    (25, "Stage 4 · train on all 232 notes, predict the 1,691 released notes", {}),
+    (27, "Stage 4 · model output on unseen released notes (two of three shown)", {"md_limit": 2, "md_chars": 560}),
+    (28, "Stage 4 · official validator on the prediction file", {}),
+    (30, "Stage 5 · clustering: 42 configurations, selection by internal metrics", {}),
+    (31, "Stage 5 · the selection curves as plotted in the notebook", {}),
+    (38, "Stage 6 · RAG over the 30 released queries (the per-query table it prints is Table 7)", {"skip_html": True}),
+    (40, "Stage 6 · a generated answer (first of four shown in the notebook)", {"md_limit": 1, "md_chars": 900}),
+    (42, "Stage 7 · live query: default knowledge base", {"out_lines": 10}),
+    (44, "Stage 7 · the same query, strict team-only knowledge base", {}),
+    (46, "Stage 8 · reproducibility manifest", {"out_lines": 14}),
+]
+nb_html = proof.notebook_cells(NB_SPEC)
+slides = proof.slide_images(DST / "slides")
+slides_html = "".join(f'<figure class="slide"><img src="{proof.b64img(p)}"><figcaption>Slide {i}</figcaption></figure>'
+                      for i, p in enumerate(slides, 1))
+repro = (HERE / "sources" / "reproducibility_rerun_2026-12-08.log").read_text(encoding="utf-8").strip()
+tests = (HERE / "sources" / "tests_2026-12-08.log").read_text(encoding="utf-8").strip()
+v1 = (ROOT / "round1_deliverables" / "validation_report.txt").read_text(encoding="utf-8").strip().split("\n")
+val1 = "\n".join(v1[:40]) + ("\n…" if len(v1) > 40 else "")
+val2 = (OUT / "ner_predictions_validation_report.txt").read_text(encoding="utf-8").strip()
+manifest_txt = "python " + manifest["python"] + " · seed " + str(manifest["seed"]) + "\n" + \
+    "\n".join(f"{k:<16}{v}" for k, v in manifest["versions"].items()) + "\n\n" + \
+    "\n".join(f"{v}  {k}" for k, v in manifest["output_md5"].items())
+
 # ============================================================================ HTML
 CSS = """
 @page { size: A4; }
@@ -346,6 +391,24 @@ figcaption { font-size: 8.8pt; color: #444; text-align: left; margin-top: 4px; }
 .pb { break-before: page; }
 .two { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
 .small { font-size: 8.8pt; }
+.nbcell { border: 1px solid #e3e3e3; border-radius: 8px; margin: 8px 0 10px; padding: 6px 10px 8px; break-inside: avoid; }
+.nbcap { font-family: 'Noto Sans', sans-serif; font-weight: bold; font-size: 9pt; color: #257de0; margin-bottom: 3px; }
+.nbin, .nbout { display: grid; grid-template-columns: 52px 1fr; gap: 4px; }
+.prompt { font-family: 'JetBrains Mono', monospace; font-size: 7.6pt; color: #257de0; padding-top: 5px; } .prompt.out { color: #e0631f; }
+.nbin pre { background: #f6f8fa; border: 1px solid #e8ebef; }
+pre { font-family: 'JetBrains Mono', 'Noto Sans Bengali', monospace; font-size: 7.6pt; line-height: 1.45; margin: 2px 0; padding: 5px 7px; border-radius: 5px; white-space: pre-wrap; word-break: break-word; }
+pre.nbstream { background: #ffffff; border: 1px dashed #e3e3e3; }
+.nbhtml table { font-size: 7.4pt; width: auto; max-width: 100%; } .nbhtml th, .nbhtml td { padding: 2px 5px; border-bottom: 1px solid #e8e8e8; text-align: right; }
+.nbhtml td { font-family: 'Noto Sans', 'Noto Sans Bengali', sans-serif; }
+.nbmd { font-family: 'Noto Sans Bengali', 'Noto Sans', sans-serif; font-size: 8.8pt; line-height: 2.0; padding: 2px 4px; }
+.nbmd .ent sub { font-size: 5.8pt; }
+img.nbimg { max-width: 92%; border: 1px solid #eee; border-radius: 4px; }
+.slidepages { page: wide; break-before: page; break-after: page; }
+.slides { display: grid; grid-template-columns: 1fr 1fr; gap: 6px 14px; }
+figure.slide { break-inside: avoid; } figure.slide img { max-height: 76mm; width: auto !important; max-width: 100%; }
+figure.slide { margin: 0; } figure.slide img { width: 100%; border: 1px solid #d0d0d0; border-radius: 3px; }
+figure.slide figcaption { text-align: center; font-size: 8pt; margin-top: 1px; }
+pre.log { background: #10161f; color: #e6edf3; font-size: 7.3pt; break-inside: auto; }
 """
 
 kpis = [
@@ -413,6 +476,7 @@ The maximum character-5-gram Jaccard similarity between any of our notes and any
 <p class="tcap">Table 1. Entity spans in our gold corpus (232 notes, 12,060 tokens; mean 52 tokens per note, range 9–103) and in the NER predictions on the 1,691 released notes (mean ≈ 131 tokens per note).</p>
 {table(t_corpus, fmt={"Share %": "{:.1f}"})}
 {figs["dist"]}
+{figs["len"]}
 
 <h2 class="pb">3. Stage 1 — Named-entity recognition</h2>
 <h3>3.1 Model and features</h3>
@@ -473,10 +537,13 @@ We selected the configuration with the highest <b>silhouette</b> (cosine), break
 The silhouette curve rises steeply up to 80–90 clusters and then flattens. Louvain, a different family of methods, independently finds 59–76 communities. Both results suggest the release contains roughly 60–90 distinct condition groups.</div>
 <p><b>Sanity check (not a score).</b> 1,315 notes print their own diagnosis line. Against these regex-extracted strings (203 distinct values), our clusters reach NMI = {ccfg["proxy_check"]["NMI"]:.3f} and ARI = {ccfg["proxy_check"]["ARI"]:.3f}.
 These strings are not the hidden gold and are much finer-grained than phenotype labels, and the check is partly circular, so we use it only to show that the structure is not arbitrary.</p>
+{figs["map"]}
 {figs["clus"]}
 <p class="tcap">Table 6. Profiles of the largest clusters (counts = number of notes in the cluster that mention the entity).</p>
 {table(t_clu, bengali_cols=("Top predicted diagnoses (notes)", "Top predicted medications (notes)"))}
 <p><b>Relationship analysis.</b> On the same NER output we computed diagnosis → medication and diagnosis → symptom associations from within-note co-occurrence, using lift and PMI. For example, the pairs <span class="bn">মেলাজমা</span> → <span class="bn">ভিটামিন সি সিরাম</span> (8 notes, lift 168.8) and <span class="bn">হাঁটুর বাত</span> → <span class="bn">গ্লুকোসামিন ও কনড্রয়েটিন সালফেট</span> (6 notes, lift 160.8) are among the strongest; the full tables are in <code>outputs/test_diagnosis_*_pairs.csv</code>.</p>
+{figs["dxmed"]}
+{figs["cooc"]}
 
 <h2 class="pb">5. Stage 3 — Retrieval-augmented question answering</h2>
 <h3>5.1 Knowledge base</h3>
@@ -552,9 +619,32 @@ We also tested five queries that were not in the released set (for example hypot
 <b>Pretrained models / external APIs at run time:</b> none. <b>Organiser resources used unchanged:</b> entity schema v1.0, annotation guidelines, worked example, <code>validate.py</code>, Round-2 test notes and queries.
 <b>Reproduction:</b> <code>python scripts/run_pipeline.py</code> (or "Run All" in <code>MedBhasha_Pipeline.ipynb</code>) regenerates every output, and <code>python scripts/check_reproducibility.py</code> verifies the hashes.
 <b>Corpus licence:</b> the team consents to release of the corpus under CC-BY-4.0, as stated in the competition rules.</p>
+
+<h2 class="pb">Appendix A. Proof of work</h2>
+<p>This appendix shows the work itself, not only its results: (A.1) cells from the team's executed demonstration notebook, with the outputs saved at run time; (A.2) the 16 slides presented at the grand finale; and (A.3) the verification logs.
+The notebook and slides are reproduced unchanged from the team's files (<code>final_report/sources/</code>). Long outputs are shortened where marked.</p>
+<h3>A.1 Executed notebook (MedBhasha_Demo.ipynb): code and saved outputs</h3>
+{nb_html}
+<section class="slidepages"><h3 style="margin-top:0">A.2 Grand-finale presentation (16 slides)</h3>
+<p class="small muted" style="margin:0 0 4px">Rendered from <code>JUSL_Health_Home_MedBhasha_Finale.pptx</code>. Every figure on the slides comes from the same pipeline outputs as this report.</p>
+<div class="slides">{slides_html}</div></section>
+<h3>A.3 Verification logs</h3>
+<p class="tcap">Full pipeline re-run for this report (8 December 2026) under a different <code>PYTHONHASHSEED</code>, compared file by file with the committed MD5 manifest</p>
+<pre class="log">$ python scripts/check_reproducibility.py
+{esc(repro)}</pre>
+<p class="tcap">Unit / sanity tests (<code>python tests/test_basics.py</code>)</p>
+<pre class="log">{esc(tests)}</pre>
+<p class="tcap">Official validator on the gold corpus (<code>round1_deliverables/validation_report.txt</code>, excerpt)</p>
+<pre class="log">{esc(val1)}</pre>
+<p class="tcap">Official validator on the NER predictions for the 1,691 released notes (<code>outputs/ner_predictions_validation_report.txt</code>)</p>
+<pre class="log">{esc(val2)}</pre>
+<p class="tcap">Run manifest (<code>outputs/run_manifest.json</code>): environment and MD5 hash of every output file</p>
+<pre class="log">{esc(manifest_txt)}</pre>
 <p class="small muted">Prepared by Team {TEAM} for the COMSYS Hackathon-8 final report and accompanying publication. All figures and tables were generated from the team's hash-verified pipeline outputs.</p>
 </body></html>"""
 
+_n = iter(range(1, 100))
+html_doc = re.sub(r"<b>Figure \d+\.</b>", lambda m: f"<b>Figure {next(_n)}.</b>", html_doc)
 report_html = DST / "_report.html"
 report_html.write_text(html_doc, encoding="utf-8")
 pdf = DST / "MedBhasha_JUSL_Health_Home_Final_Report.pdf"

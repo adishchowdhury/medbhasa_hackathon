@@ -181,3 +181,75 @@ def lines(title, series, xlabel, ylabel, xlim, xticks, ylim, yticks, width=760, 
     s.append(_text(16, T + ph / 2, ylabel, size=12, anchor="middle", weight="bold", rotate=-90))
     s.append("</svg>")
     return "\n".join(s)
+
+
+def _blue_ramp(t):
+    """Sequential single-hue ramp (light -> dark blue), t in [0, 1]."""
+    a, b = (0xf1, 0xf6, 0xfd), (0x0d, 0x4a, 0x96)
+    c = [round(a[i] + (b[i] - a[i]) * t) for i in range(3)]
+    return "#%02x%02x%02x" % tuple(c), (t > 0.55)
+
+
+def heatmap(title, rows, cols, M, xlabel, ylabel, legend_label, width=760, height=560, subtitle=None, fmt="{:.2f}"):
+    """M[i][j] in [0, 1]; sequential blue; every cell carries its value as text."""
+    L, T, R, B = 190, 70 if subtitle else 58, 110, 130
+    n, m = len(rows), len(cols)
+    cw, ch = (width - L - R) / m, (height - T - B) / n
+    s = _frame(width, height, title, subtitle)
+    for i in range(n):
+        s.append(_text(L - 8, T + i * ch + ch / 2 + 4, rows[i], size=10.5, anchor="end"))
+        for j in range(m):
+            v = M[i][j]
+            col, dark = _blue_ramp(v)
+            x, y = L + j * cw, T + i * ch
+            s.append(f'<rect x="{x + 1:.1f}" y="{y + 1:.1f}" width="{cw - 2:.1f}" height="{ch - 2:.1f}" rx="2" fill="{col}">'
+                     f'<title>{esc(rows[i])} → {esc(cols[j])}: {fmt.format(v)}</title></rect>')
+            s.append(_text(x + cw / 2, y + ch / 2 + 3.5, fmt.format(v), size=9, anchor="middle", color="#ffffff" if dark else INK))
+    for j in range(m):
+        x = L + j * cw + cw / 2
+        s.append(_text(x + 3, T + n * ch + 10, cols[j], size=10.5, anchor="end", rotate=-40))
+    s.append(_text(L + (width - L - R) / 2, height - 10, xlabel, size=12, anchor="middle", weight="bold"))
+    s.append(_text(16, T + n * ch / 2, ylabel, size=12, anchor="middle", weight="bold", rotate=-90))
+    lx, lh = width - R + 30, n * ch
+    for k in range(50):
+        col, _ = _blue_ramp(1 - k / 49)
+        s.append(f'<rect x="{lx}" y="{T + k * lh / 50:.1f}" width="14" height="{lh / 50 + 0.6:.1f}" fill="{col}"/>')
+    for t in (0, 0.5, 1):
+        s.append(_text(lx + 20, T + (1 - t) * lh + 4, f"{t:g}", size=10, color=MUTED))
+    s.append(_text(lx + 62, T + lh / 2, legend_label, size=10.5, anchor="middle", color=INK, rotate=-90))
+    s.append("</svg>")
+    return "\n".join(s)
+
+
+def scatter(title, background, groups, xlabel, ylabel, xlim, xticks, ylim, yticks, width=760, height=470, subtitle=None):
+    """background = [(x, y)] in grey; groups = [(name, color, [(x, y)])] drawn on top."""
+    L, R, T, B = 66, 20, 70 if subtitle else 56, 56
+    pw, ph = width - L - R, height - T - B
+    s = _frame(width, height, title, subtitle)
+    xs = lambda v: L + (v - xlim[0]) / (xlim[1] - xlim[0]) * pw
+    ys = lambda v: T + ph - (v - ylim[0]) / (ylim[1] - ylim[0]) * ph
+    for t in yticks:
+        s.append(f'<line x1="{L}" x2="{L + pw}" y1="{ys(t):.1f}" y2="{ys(t):.1f}" stroke="{GRID}"/>')
+        s.append(_text(L - 6, ys(t) + 4, f"{t:g}", size=10.5, anchor="end", color=MUTED))
+    for t in xticks:
+        s.append(f'<line x1="{xs(t):.1f}" x2="{xs(t):.1f}" y1="{T}" y2="{T + ph}" stroke="{GRID}"/>')
+        s.append(_text(xs(t), T + ph + 17, f"{t:g}", size=10.5, anchor="middle", color=MUTED))
+    s.append(f'<line x1="{L}" x2="{L + pw}" y1="{T + ph}" y2="{T + ph}" stroke="{AXIS}"/>')
+    s.append(f'<line x1="{L}" x2="{L}" y1="{T}" y2="{T + ph}" stroke="{AXIS}"/>')
+    for x, y in background:
+        s.append(f'<circle cx="{xs(x):.1f}" cy="{ys(y):.1f}" r="2.3" fill="#b9b9b9" opacity="0.7"/>')
+    for name, color, pts in groups:
+        for x, y in pts:
+            s.append(f'<circle cx="{xs(x):.1f}" cy="{ys(y):.1f}" r="4" fill="{color}" stroke="#fff" stroke-width="1"><title>{esc(name)}</title></circle>')
+    # legend (stacked, top-left inside plot)
+    ly = T + 14
+    items = [(n, c) for n, c, _ in groups] + [("all other clusters", "#b9b9b9")]
+    box_w = max(7.0 * len(n) for n, _ in items) + 34
+    s.append(f'<rect x="{L + 8}" y="{T + 2}" width="{box_w:.0f}" height="{len(items) * 19 + 8}" rx="5" fill="#ffffff" opacity="0.9" stroke="{GRID}"/>')
+    for k, (n, c) in enumerate(items):
+        s.append(f'<circle cx="{L + 22}" cy="{ly + k * 19:.1f}" r="5" fill="{c}"/>')
+        s.append(_text(L + 34, ly + k * 19 + 4, n, size=11.5))
+    s.append(_text(L + pw / 2, height - 10, xlabel, size=12, anchor="middle", weight="bold"))
+    s.append(_text(16, T + ph / 2, ylabel, size=12, anchor="middle", weight="bold", rotate=-90))
+    s.append("</svg>")
+    return "\n".join(s)

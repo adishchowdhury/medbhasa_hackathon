@@ -7,7 +7,9 @@ Deliverables requested by the organisers (report + paper), in `out/`:
 | `out/MedBhasha_JUSL_Health_Home_Final_Report.pdf` | the report (team, institution, members, methodology, techniques, architecture, innovations, metrics, example answers) |
 | `out/MedBhasha_JUSL_Health_Home_architecture.png` | architecture diagram, 5400 × 4050 px |
 | `out/MedBhasha_JUSL_Health_Home_architecture.svg` | same diagram, vector, with subsetted Noto fonts embedded so Bengali renders anywhere |
-| `out/figures/*.svg` | the report's charts as individual vector files |
+| `out/figures/*.svg` | the report's 12 charts as individual vector files |
+
+The PDF ends with Appendix A, "Proof of work": cells from the executed demo notebook with their saved outputs, the 16 finale slides, and the reproducibility, test and validator logs. Their sources are in `sources/` (notebook, slide deck, logs). Rendering the slides needs LibreOffice (`soffice`) and `pdftoppm`.
 
 Rebuild (needs Python deps from `requirements.txt`, `fonttools`, Node Playwright with Chromium, and the Noto Sans / Noto Serif / Noto Sans Bengali / Noto Serif Bengali fonts):
 
