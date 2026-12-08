@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 330" width="760" height="330" role="img" aria-label="Clustering model selection (2): Davies–Bouldin index vs. number of clusters">
+<rect width="760" height="330" fill="#ffffff"/>
+<text x="14.0" y="24.0" font-size="15" text-anchor="start" font-weight="bold" fill="#191919" font-family="'Noto Sans','Noto Sans Bengali',sans-serif">Clustering model selection (2): Davies–Bouldin index vs. number of clusters</text>
+<line x1="66" x2="740" y1="274.0" y2="274.0" stroke="#e4e4e4"/>
+<text x="60.0" y="278.0" font-size="10.5" text-anchor="end" font-weight="normal" fill="#5b5b5b" font-family="'Noto Sans','Noto Sans Bengali',sans-serif">0.6</text>
+<line x1="66" x2="740" y1="219.5" y2="219.5" stroke="#e4e4e4"/>
+<text x="60.0" y="223.5" font-size="10.5" text-anchor="end" font-weight="normal" fill="#5b5b5b" font-family="'Noto Sans','Noto Sans Bengali',sans-serif">0.9</text>
+<line x1="66" x2="740" y1="165.0" y2="165.0" stroke="#e4e4e4"/>
+<text x="60.0" y="169.0" font-size="10.5" text-anchor="end" font-weight="normal" fill="#5b5b5b" font-family="'Noto Sans','Noto Sans Bengali',sans-serif">1.2</text>
+<line x1="66" x2="740" y1="110.5" y2="110.5" stroke="#e4e4e4"/>
+<text x="60.0" y="114.5" font-size="10.5" text-anchor="end" font-weight="normal" fill="#5b5b5b" font-family="'Noto Sans','Noto Sans Bengali',sans-serif">1.5</text>
+<line x1="66" x2="740" y1="56.0" y2="56.0" stroke="#e4e4e4"/>
+<text x="60.0" y="60.0" font-size="10.5" text-anchor="end" font-weight="normal" fill="#5b5b5b" font-family="'Noto Sans','Noto Sans Bengali',sans-serif">1.8</text>
+<line x1="99.7" x2="99.7" y1="274" y2="278" stroke="#9a9a9a"/>
+<text x="99.7" y="291.0" font-size="10.5" text-anchor="middle" font-weight="normal" fill="#5b5b5b" font-family="'Noto Sans','Noto Sans Bengali',sans-serif">20</text>
+<line x1="167.1" x2="167.1" y1="274" y2="278" stroke="#9a9a9a"/>
+<text x="167.1" y="291.0" font-size="10.5" text-anchor="middle" font-weight="normal" fill="#5b5b5b" font-family="'Noto Sans','Noto Sans Bengali',sans-serif">40</text>
+<line x1="234.5" x2="234.5" y1="274" y2="278" stroke="#9a9a9a"/>
+<text x="234.5" y="291.0" font-size="10.5" text-anchor="middle" font-weight="normal" fill="#5b5b5b" font-family="'Noto Sans','Noto Sans Bengali',sans-serif">60</text>
+<line x1="301.9" x2="301.9" y1="274" y2="278" stroke="#9a9a9a"/>
+<text x="301.9" y="291.0" font-size="10.5" text-anchor="middle" font-weight="normal" fill="#5b5b5b" font-family="'Noto Sans','Noto Sans Bengali',sans-serif">80</text>
+<line x1="369.3" x2="369.3" y1="274" y2="278" stroke="#9a9a9a"/>
+<text x="369.3" y="291.0" font-size="10.5" text-anchor="middle" font-weight="normal" fill="#5b5b5b" font-family="'Noto Sans','Noto Sans Bengali',sans-serif">100</text>
+<line x1="436.7" x2="436.7" y1="274" y2="278" stroke="#9a9a9a"/>
+<text x="436.7" y="291.0" font-size="10.5" text-anchor="middle" font-weight="normal" fill="#5b5b5b" font-family="'Noto Sans','Noto Sans Bengali',sans-serif">120</text>
+<line x1="504.1" x2="504.1" y1="274" y2="278" stroke="#9a9a9a"/>
+<text x="504.1" y="291.0" font-size="10.5" text-anchor="middle" font-weight="normal" fill="#5b5b5b" font-family="'Noto Sans','Noto Sans Bengali',sans-serif">140</text>
+<line x1="571.5" x2="571.5" y1="274" y2="278" stroke="#9a9a9a"/>
+<text x="571.5" y="291.0" font-size="10.5" text-anchor="middle" font-weight="normal" fill="#5b5b5b" font-family="'Noto Sans','Noto Sans Bengali',sans-serif">160</text>
+<line x1="638.9" x2="638.9" y1="274" y2="278" stroke="#9a9a9a"/>
+<text x="638.9" y="291.0" font-size="10.5" text-anchor="middle" font-weight="normal" fill="#5b5b5b" font-family="'Noto Sans','Noto Sans Bengali',sans-serif">180</text>
+<line x1="706.3" x2="706.3" y1="274" y2="278" stroke="#9a9a9a"/>
+<text x="706.3" y="291.0" font-size="10.5" text-anchor="middle" font-weight="normal" fill="#5b5b5b" font-family="'Noto Sans','Noto Sans Bengali',sans-serif">200</text>
+<line x1="66" x2="740" y1="274" y2="274" stroke="#9a9a9a"/>
+<line x1="66" x2="66" y1="56" y2="274" stroke="#9a9a9a"/>
+<line x1="335.6" x2="335.6" y1="56" y2="274" stroke="#5b5b5b" stroke-dasharray="4 3"/>
+<text x="340.6" y="68.0" font-size="10.5" text-anchor="start" font-weight="normal" fill="#5b5b5b" font-family="'Noto Sans','Noto Sans Bengali',sans-serif">selected</text>
+<path d="M99.7,-36.2 L133.4,50.3 L167.1,101.2 L200.8,166.4 L234.5,193.3 L268.2,215.2 L301.9,234.7 L335.6,248.3 L369.3,245.5 L403.0,242.0 L436.7,239.5 L470.4,246.7 L504.1,243.9 L537.8,239.1 L571.5,235.8 L605.2,243.6 L638.9,245.3 L672.6,243.4 L706.3,247.3" fill="none" stroke="#257de0" stroke-width="2"/>
+<circle cx="99.7" cy="-36.2" r="3.6" fill="#257de0" stroke="#fff" stroke-width="1.5"><title>k-means: x=20, y=2.307</title></circle>
+<circle cx="133.4" cy="50.3" r="3.6" fill="#257de0" stroke="#fff" stroke-width="1.5"><title>k-means: x=30, y=1.831</title></circle>
+<circle cx="167.1" cy="101.2" r="3.6" fill="#257de0" stroke="#fff" stroke-width="1.5"><title>k-means: x=40, y=1.551</title></circle>
+<circle cx="200.8" cy="166.4" r="3.6" fill="#257de0" stroke="#fff" stroke-width="1.5"><title>k-means: x=50, y=1.192</title></circle>
+<circle cx="234.5" cy="193.3" r="3.6" fill="#257de0" stroke="#fff" stroke-width="1.5"><title>k-means: x=60, y=1.044</title></circle>
+<circle cx="268.2" cy="215.2" r="3.6" fill="#257de0" stroke="#fff" stroke-width="1.5"><title>k-means: x=70, y=0.924</title></circle>
+<circle cx="301.9" cy="234.7" r="3.6" fill="#257de0" stroke="#fff" stroke-width="1.5"><title>k-means: x=80, y=0.816</title></circle>
+<circle cx="335.6" cy="248.3" r="3.6" fill="#257de0" stroke="#fff" stroke-width="1.5"><title>k-means: x=90, y=0.742</title></circle>
+<circle cx="369.3" cy="245.5" r="3.6" fill="#257de0" stroke="#fff" stroke-width="1.5"><title>k-means: x=100, y=0.757</title></circle>
+<circle cx="403.0" cy="242.0" r="3.6" fill="#257de0" stroke="#fff" stroke-width="1.5"><title>k-means: x=110, y=0.776</title></circle>
+<circle cx="436.7" cy="239.5" r="3.6" fill="#257de0" stroke="#fff" stroke-width="1.5"><title>k-means: x=120, y=0.790</title></circle>
+<circle cx="470.4" cy="246.7" r="3.6" fill="#257de0" stroke="#fff" stroke-width="1.5"><title>k-means: x=130, y=0.750</title></circle>
+<circle cx="504.1" cy="243.9" r="3.6" fill="#257de0" stroke="#fff" stroke-width="1.5"><title>k-means: x=140, y=0.766</title></circle>
+<circle cx="537.8" cy="239.1" r="3.6" fill="#257de0" stroke="#fff" stroke-width="1.5"><title>k-means: x=150, y=0.792</title></circle>
+<circle cx="571.5" cy="235.8" r="3.6" fill="#257de0" stroke="#fff" stroke-width="1.5"><title>k-means: x=160, y=0.810</title></circle>
+<circle cx="605.2" cy="243.6" r="3.6" fill="#257de0" stroke="#fff" stroke-width="1.5"><title>k-means: x=170, y=0.767</title></circle>
+<circle cx="638.9" cy="245.3" r="3.6" fill="#257de0" stroke="#fff" stroke-width="1.5"><title>k-means: x=180, y=0.758</title></circle>
+<circle cx="672.6" cy="243.4" r="3.6" fill="#257de0" stroke="#fff" stroke-width="1.5"><title>k-means: x=190, y=0.769</title></circle>
+<circle cx="706.3" cy="247.3" r="3.6" fill="#257de0" stroke="#fff" stroke-width="1.5"><title>k-means: x=200, y=0.747</title></circle>
+<path d="M99.7,-11.4 L133.4,46.6 L167.1,112.0 L200.8,148.5 L234.5,186.8 L268.2,224.7 L301.9,231.8 L335.6,252.8 L369.3,245.2 L403.0,244.0 L436.7,247.2 L470.4,243.0 L504.1,244.1 L537.8,250.8 L571.5,251.3 L605.2,254.0 L638.9,254.2 L672.6,249.6 L706.3,249.4" fill="none" stroke="#f47230" stroke-width="2"/>
+<circle cx="99.7" cy="-11.4" r="3.6" fill="#f47230" stroke="#fff" stroke-width="1.5"><title>Ward: x=20, y=2.171</title></circle>
+<circle cx="133.4" cy="46.6" r="3.6" fill="#f47230" stroke="#fff" stroke-width="1.5"><title>Ward: x=30, y=1.852</title></circle>
+<circle cx="167.1" cy="112.0" r="3.6" fill="#f47230" stroke="#fff" stroke-width="1.5"><title>Ward: x=40, y=1.492</title></circle>
+<circle cx="200.8" cy="148.5" r="3.6" fill="#f47230" stroke="#fff" stroke-width="1.5"><title>Ward: x=50, y=1.291</title></circle>
+<circle cx="234.5" cy="186.8" r="3.6" fill="#f47230" stroke="#fff" stroke-width="1.5"><title>Ward: x=60, y=1.080</title></circle>
+<circle cx="268.2" cy="224.7" r="3.6" fill="#f47230" stroke="#fff" stroke-width="1.5"><title>Ward: x=70, y=0.872</title></circle>
+<circle cx="301.9" cy="231.8" r="3.6" fill="#f47230" stroke="#fff" stroke-width="1.5"><title>Ward: x=80, y=0.832</title></circle>
+<circle cx="335.6" cy="252.8" r="3.6" fill="#f47230" stroke="#fff" stroke-width="1.5"><title>Ward: x=90, y=0.717</title></circle>
+<circle cx="369.3" cy="245.2" r="3.6" fill="#f47230" stroke="#fff" stroke-width="1.5"><title>Ward: x=100, y=0.759</title></circle>
+<circle cx="403.0" cy="244.0" r="3.6" fill="#f47230" stroke="#fff" stroke-width="1.5"><title>Ward: x=110, y=0.765</title></circle>
+<circle cx="436.7" cy="247.2" r="3.6" fill="#f47230" stroke="#fff" stroke-width="1.5"><title>Ward: x=120, y=0.747</title></circle>
+<circle cx="470.4" cy="243.0" r="3.6" fill="#f47230" stroke="#fff" stroke-width="1.5"><title>Ward: x=130, y=0.771</title></circle>
+<circle cx="504.1" cy="244.1" r="3.6" fill="#f47230" stroke="#fff" stroke-width="1.5"><title>Ward: x=140, y=0.765</title></circle>
+<circle cx="537.8" cy="250.8" r="3.6" fill="#f47230" stroke="#fff" stroke-width="1.5"><title>Ward: x=150, y=0.728</title></circle>
+<circle cx="571.5" cy="251.3" r="3.6" fill="#f47230" stroke="#fff" stroke-width="1.5"><title>Ward: x=160, y=0.725</title></circle>
+<circle cx="605.2" cy="254.0" r="3.6" fill="#f47230" stroke="#fff" stroke-width="1.5"><title>Ward: x=170, y=0.710</title></circle>
+<circle cx="638.9" cy="254.2" r="3.6" fill="#f47230" stroke="#fff" stroke-width="1.5"><title>Ward: x=180, y=0.709</title></circle>
+<circle cx="672.6" cy="249.6" r="3.6" fill="#f47230" stroke="#fff" stroke-width="1.5"><title>Ward: x=190, y=0.735</title></circle>
+<circle cx="706.3" cy="249.4" r="3.6" fill="#f47230" stroke="#fff" stroke-width="1.5"><title>Ward: x=200, y=0.735</title></circle>
+<rect x="226.6" y="149.4" width="9" height="9" fill="#00b894" stroke="#fff" stroke-width="1.5" transform="rotate(45 231.1 153.9)"><title>Louvain (4 resolutions) res 0.5</title></rect>
+<rect x="243.5" y="165.7" width="9" height="9" fill="#00b894" stroke="#fff" stroke-width="1.5" transform="rotate(45 248.0 170.2)"><title>Louvain (4 resolutions) res 1</title></rect>
+<rect x="260.3" y="191.3" width="9" height="9" fill="#00b894" stroke="#fff" stroke-width="1.5" transform="rotate(45 264.8 195.8)"><title>Louvain (4 resolutions) res 2</title></rect>
+<rect x="283.9" y="221.8" width="9" height="9" fill="#00b894" stroke="#fff" stroke-width="1.5" transform="rotate(45 288.4 226.3)"><title>Louvain (4 resolutions) res 4</title></rect>
+<text x="570.4" y="44.0" font-size="12" text-anchor="start" font-weight="normal" fill="#191919" font-family="'Noto Sans','Noto Sans Bengali',sans-serif">Louvain (4 resolutions)</text><rect x="554.4" y="34.0" width="11" height="11" rx="2" fill="#00b894"/><text x="503.6" y="44.0" font-size="12" text-anchor="start" font-weight="normal" fill="#191919" font-family="'Noto Sans','Noto Sans Bengali',sans-serif">Ward</text><rect x="487.6" y="34.0" width="11" height="11" rx="2" fill="#f47230"/><text x="415.2" y="44.0" font-size="12" text-anchor="start" font-weight="normal" fill="#191919" font-family="'Noto Sans','Noto Sans Bengali',sans-serif">k-means</text><rect x="399.2" y="34.0" width="11" height="11" rx="2" fill="#257de0"/>
+<text x="403.0" y="320.0" font-size="12" text-anchor="middle" font-weight="bold" fill="#191919" font-family="'Noto Sans','Noto Sans Bengali',sans-serif">Number of clusters</text>
+<text x="16.0" y="165.0" font-size="12" text-anchor="middle" font-weight="bold" fill="#191919" font-family="'Noto Sans','Noto Sans Bengali',sans-serif" transform="rotate(-90 16.0 165.0)">Davies–Bouldin (lower is better)</text>
+</svg>

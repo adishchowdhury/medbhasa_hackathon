@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 360" width="760" height="360" role="img" aria-label="NER ablation: entity-level F1 under two cross-validation schemes">
+<rect width="760" height="360" fill="#ffffff"/>
+<text x="14.0" y="24.0" font-size="15" text-anchor="start" font-weight="bold" fill="#191919" font-family="'Noto Sans','Noto Sans Bengali',sans-serif">NER ablation: entity-level F1 under two cross-validation schemes</text>
+<line x1="66" x2="744" y1="296.0" y2="296.0" stroke="#e4e4e4" stroke-width="1"/>
+<text x="60.0" y="300.0" font-size="10.5" text-anchor="end" font-weight="normal" fill="#5b5b5b" font-family="'Noto Sans','Noto Sans Bengali',sans-serif">0</text>
+<line x1="66" x2="744" y1="248.0" y2="248.0" stroke="#e4e4e4" stroke-width="1"/>
+<text x="60.0" y="252.0" font-size="10.5" text-anchor="end" font-weight="normal" fill="#5b5b5b" font-family="'Noto Sans','Noto Sans Bengali',sans-serif">0.2</text>
+<line x1="66" x2="744" y1="200.0" y2="200.0" stroke="#e4e4e4" stroke-width="1"/>
+<text x="60.0" y="204.0" font-size="10.5" text-anchor="end" font-weight="normal" fill="#5b5b5b" font-family="'Noto Sans','Noto Sans Bengali',sans-serif">0.4</text>
+<line x1="66" x2="744" y1="152.0" y2="152.0" stroke="#e4e4e4" stroke-width="1"/>
+<text x="60.0" y="156.0" font-size="10.5" text-anchor="end" font-weight="normal" fill="#5b5b5b" font-family="'Noto Sans','Noto Sans Bengali',sans-serif">0.6</text>
+<line x1="66" x2="744" y1="104.0" y2="104.0" stroke="#e4e4e4" stroke-width="1"/>
+<text x="60.0" y="108.0" font-size="10.5" text-anchor="end" font-weight="normal" fill="#5b5b5b" font-family="'Noto Sans','Noto Sans Bengali',sans-serif">0.8</text>
+<line x1="66" x2="744" y1="56.0" y2="56.0" stroke="#e4e4e4" stroke-width="1"/>
+<text x="60.0" y="60.0" font-size="10.5" text-anchor="end" font-weight="normal" fill="#5b5b5b" font-family="'Noto Sans','Noto Sans Bengali',sans-serif">1</text>
+<line x1="66" x2="744" y1="296" y2="296" stroke="#9a9a9a" stroke-width="1"/>
+<path d="M85.6,296.0 L85.6,88.8 Q85.6,85.8 88.6,85.8 L146.8,85.8 Q149.8,85.8 149.8,88.8 L149.8,296.0 Z" fill="#257de0"><title>Full model
+(lexicon + section) · Random 5-fold (by note): 0.876</title></path>
+<text x="117.7" y="81.8" font-size="9.5" text-anchor="middle" font-weight="normal" fill="#191919" font-family="'Noto Sans','Noto Sans Bengali',sans-serif">0.876</text>
+<path d="M151.8,296.0 L151.8,92.4 Q151.8,89.4 154.8,89.4 L212.9,89.4 Q215.9,89.4 215.9,92.4 L215.9,296.0 Z" fill="#f47230"><title>Full model
+(lexicon + section) · Domain-held-out 5-fold: 0.861</title></path>
+<text x="183.8" y="85.4" font-size="9.5" text-anchor="middle" font-weight="normal" fill="#191919" font-family="'Noto Sans','Noto Sans Bengali',sans-serif">0.861</text>
+<text x="150.8" y="313.0" font-size="11.5" text-anchor="middle" font-weight="normal" fill="#191919" font-family="'Noto Sans','Noto Sans Bengali',sans-serif">Full model</text>
+<text x="150.8" y="327.0" font-size="11.5" text-anchor="middle" font-weight="normal" fill="#191919" font-family="'Noto Sans','Noto Sans Bengali',sans-serif">(lexicon + section)</text>
+<path d="M255.1,296.0 L255.1,95.8 Q255.1,92.8 258.1,92.8 L316.2,92.8 Q319.2,92.8 319.2,95.8 L319.2,296.0 Z" fill="#257de0"><title>No gazetteer
+lexicon · Random 5-fold (by note): 0.847</title></path>
+<text x="287.2" y="88.8" font-size="9.5" text-anchor="middle" font-weight="normal" fill="#191919" font-family="'Noto Sans','Noto Sans Bengali',sans-serif">0.847</text>
+<path d="M321.2,296.0 L321.2,103.7 Q321.2,100.7 324.2,100.7 L382.4,100.7 Q385.4,100.7 385.4,103.7 L385.4,296.0 Z" fill="#f47230"><title>No gazetteer
+lexicon · Domain-held-out 5-fold: 0.814</title></path>
+<text x="353.3" y="96.7" font-size="9.5" text-anchor="middle" font-weight="normal" fill="#191919" font-family="'Noto Sans','Noto Sans Bengali',sans-serif">0.814</text>
+<text x="320.2" y="313.0" font-size="11.5" text-anchor="middle" font-weight="normal" fill="#191919" font-family="'Noto Sans','Noto Sans Bengali',sans-serif">No gazetteer</text>
+<text x="320.2" y="327.0" font-size="11.5" text-anchor="middle" font-weight="normal" fill="#191919" font-family="'Noto Sans','Noto Sans Bengali',sans-serif">lexicon</text>
+<path d="M424.6,296.0 L424.6,88.4 Q424.6,85.4 427.6,85.4 L485.8,85.4 Q488.8,85.4 488.8,88.4 L488.8,296.0 Z" fill="#257de0"><title>No section
+features · Random 5-fold (by note): 0.877</title></path>
+<text x="456.7" y="81.4" font-size="9.5" text-anchor="middle" font-weight="normal" fill="#191919" font-family="'Noto Sans','Noto Sans Bengali',sans-serif">0.877</text>
+<path d="M490.8,296.0 L490.8,93.3 Q490.8,90.3 493.8,90.3 L551.9,90.3 Q554.9,90.3 554.9,93.3 L554.9,296.0 Z" fill="#f47230"><title>No section
+features · Domain-held-out 5-fold: 0.857</title></path>
+<text x="522.8" y="86.3" font-size="9.5" text-anchor="middle" font-weight="normal" fill="#191919" font-family="'Noto Sans','Noto Sans Bengali',sans-serif">0.857</text>
+<text x="489.8" y="313.0" font-size="11.5" text-anchor="middle" font-weight="normal" fill="#191919" font-family="'Noto Sans','Noto Sans Bengali',sans-serif">No section</text>
+<text x="489.8" y="327.0" font-size="11.5" text-anchor="middle" font-weight="normal" fill="#191919" font-family="'Noto Sans','Noto Sans Bengali',sans-serif">features</text>
+<path d="M594.1,296.0 L594.1,95.4 Q594.1,92.4 597.1,92.4 L655.2,92.4 Q658.2,92.4 658.2,95.4 L658.2,296.0 Z" fill="#257de0"><title>Plain CRF
+(neither) · Random 5-fold (by note): 0.848</title></path>
+<text x="626.2" y="88.4" font-size="9.5" text-anchor="middle" font-weight="normal" fill="#191919" font-family="'Noto Sans','Noto Sans Bengali',sans-serif">0.848</text>
+<path d="M660.2,296.0 L660.2,103.9 Q660.2,100.9 663.2,100.9 L721.4,100.9 Q724.4,100.9 724.4,103.9 L724.4,296.0 Z" fill="#f47230"><title>Plain CRF
+(neither) · Domain-held-out 5-fold: 0.813</title></path>
+<text x="692.3" y="96.9" font-size="9.5" text-anchor="middle" font-weight="normal" fill="#191919" font-family="'Noto Sans','Noto Sans Bengali',sans-serif">0.813</text>
+<text x="659.2" y="313.0" font-size="11.5" text-anchor="middle" font-weight="normal" fill="#191919" font-family="'Noto Sans','Noto Sans Bengali',sans-serif">Plain CRF</text>
+<text x="659.2" y="327.0" font-size="11.5" text-anchor="middle" font-weight="normal" fill="#191919" font-family="'Noto Sans','Noto Sans Bengali',sans-serif">(neither)</text>
+<text x="405.0" y="350.0" font-size="12" text-anchor="middle" font-weight="bold" fill="#191919" font-family="'Noto Sans','Noto Sans Bengali',sans-serif">Model configuration</text>
+<text x="16.0" y="176.0" font-size="12" text-anchor="middle" font-weight="bold" fill="#191919" font-family="'Noto Sans','Noto Sans Bengali',sans-serif" transform="rotate(-90 16.0 176.0)">Entity-level micro F1 (seqeval)</text>
+<text x="581.6" y="44.0" font-size="12" text-anchor="start" font-weight="normal" fill="#191919" font-family="'Noto Sans','Noto Sans Bengali',sans-serif">Domain-held-out 5-fold</text><rect x="565.6" y="34.0" width="11" height="11" rx="2" fill="#f47230"/><text x="378.0" y="44.0" font-size="12" text-anchor="start" font-weight="normal" fill="#191919" font-family="'Noto Sans','Noto Sans Bengali',sans-serif">Random 5-fold (by note)</text><rect x="362.0" y="34.0" width="11" height="11" rx="2" fill="#257de0"/>
+</svg>

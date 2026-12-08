@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 390" width="760" height="390" role="img" aria-label="NER per-entity-type precision, recall and F1 (domain-held-out 5-fold CV)">
+<rect width="760" height="390" fill="#ffffff"/>
+<text x="14.0" y="24.0" font-size="15" text-anchor="start" font-weight="bold" fill="#191919" font-family="'Noto Sans','Noto Sans Bengali',sans-serif">NER per-entity-type precision, recall and F1 (domain-held-out 5-fold CV)</text>
+<line x1="66" x2="744" y1="298.0" y2="298.0" stroke="#e4e4e4" stroke-width="1"/>
+<text x="60.0" y="302.0" font-size="10.5" text-anchor="end" font-weight="normal" fill="#5b5b5b" font-family="'Noto Sans','Noto Sans Bengali',sans-serif">0</text>
+<line x1="66" x2="744" y1="249.6" y2="249.6" stroke="#e4e4e4" stroke-width="1"/>
+<text x="60.0" y="253.6" font-size="10.5" text-anchor="end" font-weight="normal" fill="#5b5b5b" font-family="'Noto Sans','Noto Sans Bengali',sans-serif">0.2</text>
+<line x1="66" x2="744" y1="201.2" y2="201.2" stroke="#e4e4e4" stroke-width="1"/>
+<text x="60.0" y="205.2" font-size="10.5" text-anchor="end" font-weight="normal" fill="#5b5b5b" font-family="'Noto Sans','Noto Sans Bengali',sans-serif">0.4</text>
+<line x1="66" x2="744" y1="152.8" y2="152.8" stroke="#e4e4e4" stroke-width="1"/>
+<text x="60.0" y="156.8" font-size="10.5" text-anchor="end" font-weight="normal" fill="#5b5b5b" font-family="'Noto Sans','Noto Sans Bengali',sans-serif">0.6</text>
+<line x1="66" x2="744" y1="104.4" y2="104.4" stroke="#e4e4e4" stroke-width="1"/>
+<text x="60.0" y="108.4" font-size="10.5" text-anchor="end" font-weight="normal" fill="#5b5b5b" font-family="'Noto Sans','Noto Sans Bengali',sans-serif">0.8</text>
+<line x1="66" x2="744" y1="56.0" y2="56.0" stroke="#e4e4e4" stroke-width="1"/>
+<text x="60.0" y="60.0" font-size="10.5" text-anchor="end" font-weight="normal" fill="#5b5b5b" font-family="'Noto Sans','Noto Sans Bengali',sans-serif">1</text>
+<line x1="66" x2="744" y1="298" y2="298" stroke="#9a9a9a" stroke-width="1"/>
+<path d="M74.5,298.0 L74.5,80.9 Q74.5,77.9 77.5,77.9 L87.1,77.9 Q90.1,77.9 90.1,80.9 L90.1,298.0 Z" fill="#257de0"><title>DIAGNOSIS · Precision: 0.91</title></path>
+<path d="M92.1,298.0 L92.1,80.0 Q92.1,77.0 95.1,77.0 L104.7,77.0 Q107.7,77.0 107.7,80.0 L107.7,298.0 Z" fill="#f47230"><title>DIAGNOSIS · Recall: 0.91</title></path>
+<path d="M109.7,298.0 L109.7,80.4 Q109.7,77.4 112.7,77.4 L122.3,77.4 Q125.3,77.4 125.3,80.4 L125.3,298.0 Z" fill="#00b894"><title>DIAGNOSIS · F1: 0.91</title></path>
+<text x="103.9" y="312.0" font-size="10.5" text-anchor="end" font-weight="normal" fill="#191919" font-family="'Noto Sans','Noto Sans Bengali',sans-serif" transform="rotate(-30 103.9 312.0)">DIAGNOSIS</text>
+<path d="M142.3,298.0 L142.3,111.5 Q142.3,108.5 145.3,108.5 L154.9,108.5 Q157.9,108.5 157.9,111.5 L157.9,298.0 Z" fill="#257de0"><title>SYMPTOM · Precision: 0.78</title></path>
+<path d="M159.9,298.0 L159.9,112.8 Q159.9,109.8 162.9,109.8 L172.5,109.8 Q175.5,109.8 175.5,112.8 L175.5,298.0 Z" fill="#f47230"><title>SYMPTOM · Recall: 0.78</title></path>
+<path d="M177.5,298.0 L177.5,112.1 Q177.5,109.1 180.5,109.1 L190.1,109.1 Q193.1,109.1 193.1,112.1 L193.1,298.0 Z" fill="#00b894"><title>SYMPTOM · F1: 0.78</title></path>
+<text x="171.7" y="312.0" font-size="10.5" text-anchor="end" font-weight="normal" fill="#191919" font-family="'Noto Sans','Noto Sans Bengali',sans-serif" transform="rotate(-30 171.7 312.0)">SYMPTOM</text>
+<path d="M210.1,298.0 L210.1,76.3 Q210.1,73.3 213.1,73.3 L222.7,73.3 Q225.7,73.3 225.7,76.3 L225.7,298.0 Z" fill="#257de0"><title>MEDICATION · Precision: 0.93</title></path>
+<path d="M227.7,298.0 L227.7,83.1 Q227.7,80.1 230.7,80.1 L240.3,80.1 Q243.3,80.1 243.3,83.1 L243.3,298.0 Z" fill="#f47230"><title>MEDICATION · Recall: 0.90</title></path>
+<path d="M245.3,298.0 L245.3,79.7 Q245.3,76.7 248.3,76.7 L257.9,76.7 Q260.9,76.7 260.9,79.7 L260.9,298.0 Z" fill="#00b894"><title>MEDICATION · F1: 0.91</title></path>
+<text x="239.5" y="312.0" font-size="10.5" text-anchor="end" font-weight="normal" fill="#191919" font-family="'Noto Sans','Noto Sans Bengali',sans-serif" transform="rotate(-30 239.5 312.0)">MEDICATION</text>
+<path d="M277.9,298.0 L277.9,80.8 Q277.9,77.8 280.9,77.8 L290.5,77.8 Q293.5,77.8 293.5,80.8 L293.5,298.0 Z" fill="#257de0"><title>DOSAGE · Precision: 0.91</title></path>
+<path d="M295.5,298.0 L295.5,77.5 Q295.5,74.5 298.5,74.5 L308.1,74.5 Q311.1,74.5 311.1,77.5 L311.1,298.0 Z" fill="#f47230"><title>DOSAGE · Recall: 0.92</title></path>
+<path d="M313.1,298.0 L313.1,79.2 Q313.1,76.2 316.1,76.2 L325.7,76.2 Q328.7,76.2 328.7,79.2 L328.7,298.0 Z" fill="#00b894"><title>DOSAGE · F1: 0.92</title></path>
+<text x="307.3" y="312.0" font-size="10.5" text-anchor="end" font-weight="normal" fill="#191919" font-family="'Noto Sans','Noto Sans Bengali',sans-serif" transform="rotate(-30 307.3 312.0)">DOSAGE</text>
+<path d="M345.7,298.0 L345.7,88.2 Q345.7,85.2 348.7,85.2 L358.3,85.2 Q361.3,85.2 361.3,88.2 L361.3,298.0 Z" fill="#257de0"><title>TEST · Precision: 0.88</title></path>
+<path d="M363.3,298.0 L363.3,95.0 Q363.3,92.0 366.3,92.0 L375.9,92.0 Q378.9,92.0 378.9,95.0 L378.9,298.0 Z" fill="#f47230"><title>TEST · Recall: 0.85</title></path>
+<path d="M380.9,298.0 L380.9,91.6 Q380.9,88.6 383.9,88.6 L393.5,88.6 Q396.5,88.6 396.5,91.6 L396.5,298.0 Z" fill="#00b894"><title>TEST · F1: 0.87</title></path>
+<text x="375.1" y="312.0" font-size="10.5" text-anchor="end" font-weight="normal" fill="#191919" font-family="'Noto Sans','Noto Sans Bengali',sans-serif" transform="rotate(-30 375.1 312.0)">TEST</text>
+<path d="M413.5,298.0 L413.5,85.2 Q413.5,82.2 416.5,82.2 L426.1,82.2 Q429.1,82.2 429.1,85.2 L429.1,298.0 Z" fill="#257de0"><title>TEST_RESULT · Precision: 0.89</title></path>
+<path d="M431.1,298.0 L431.1,105.5 Q431.1,102.5 434.1,102.5 L443.7,102.5 Q446.7,102.5 446.7,105.5 L446.7,298.0 Z" fill="#f47230"><title>TEST_RESULT · Recall: 0.81</title></path>
+<path d="M448.7,298.0 L448.7,95.9 Q448.7,92.9 451.7,92.9 L461.3,92.9 Q464.3,92.9 464.3,95.9 L464.3,298.0 Z" fill="#00b894"><title>TEST_RESULT · F1: 0.85</title></path>
+<text x="442.9" y="312.0" font-size="10.5" text-anchor="end" font-weight="normal" fill="#191919" font-family="'Noto Sans','Noto Sans Bengali',sans-serif" transform="rotate(-30 442.9 312.0)">TEST_RESULT</text>
+<path d="M481.3,298.0 L481.3,117.2 Q481.3,114.2 484.3,114.2 L493.9,114.2 Q496.9,114.2 496.9,117.2 L496.9,298.0 Z" fill="#257de0"><title>BODY_SITE · Precision: 0.76</title></path>
+<path d="M498.9,298.0 L498.9,120.7 Q498.9,117.7 501.9,117.7 L511.5,117.7 Q514.5,117.7 514.5,120.7 L514.5,298.0 Z" fill="#f47230"><title>BODY_SITE · Recall: 0.75</title></path>
+<path d="M516.5,298.0 L516.5,118.9 Q516.5,115.9 519.5,115.9 L529.1,115.9 Q532.1,115.9 532.1,118.9 L532.1,298.0 Z" fill="#00b894"><title>BODY_SITE · F1: 0.75</title></path>
+<text x="510.7" y="312.0" font-size="10.5" text-anchor="end" font-weight="normal" fill="#191919" font-family="'Noto Sans','Noto Sans Bengali',sans-serif" transform="rotate(-30 510.7 312.0)">BODY_SITE</text>
+<path d="M549.1,298.0 L549.1,96.8 Q549.1,93.8 552.1,93.8 L561.7,93.8 Q564.7,93.8 564.7,96.8 L564.7,298.0 Z" fill="#257de0"><title>PROCEDURE · Precision: 0.84</title></path>
+<path d="M566.7,298.0 L566.7,122.0 Q566.7,119.0 569.7,119.0 L579.3,119.0 Q582.3,119.0 582.3,122.0 L582.3,298.0 Z" fill="#f47230"><title>PROCEDURE · Recall: 0.74</title></path>
+<path d="M584.3,298.0 L584.3,110.2 Q584.3,107.2 587.3,107.2 L596.9,107.2 Q599.9,107.2 599.9,110.2 L599.9,298.0 Z" fill="#00b894"><title>PROCEDURE · F1: 0.79</title></path>
+<text x="578.5" y="312.0" font-size="10.5" text-anchor="end" font-weight="normal" fill="#191919" font-family="'Noto Sans','Noto Sans Bengali',sans-serif" transform="rotate(-30 578.5 312.0)">PROCEDURE</text>
+<path d="M616.9,298.0 L616.9,66.3 Q616.9,63.3 619.9,63.3 L629.5,63.3 Q632.5,63.3 632.5,66.3 L632.5,298.0 Z" fill="#257de0"><title>TEMPORAL · Precision: 0.97</title></path>
+<path d="M634.5,298.0 L634.5,74.4 Q634.5,71.4 637.5,71.4 L647.1,71.4 Q650.1,71.4 650.1,74.4 L650.1,298.0 Z" fill="#f47230"><title>TEMPORAL · Recall: 0.94</title></path>
+<path d="M652.1,298.0 L652.1,70.4 Q652.1,67.4 655.1,67.4 L664.7,67.4 Q667.7,67.4 667.7,70.4 L667.7,298.0 Z" fill="#00b894"><title>TEMPORAL · F1: 0.95</title></path>
+<text x="646.3" y="312.0" font-size="10.5" text-anchor="end" font-weight="normal" fill="#191919" font-family="'Noto Sans','Noto Sans Bengali',sans-serif" transform="rotate(-30 646.3 312.0)">TEMPORAL</text>
+<path d="M684.7,298.0 L684.7,76.7 Q684.7,73.7 687.7,73.7 L697.3,73.7 Q700.3,73.7 700.3,76.7 L700.3,298.0 Z" fill="#257de0"><title>NEG_UNCERT. · Precision: 0.93</title></path>
+<path d="M702.3,298.0 L702.3,90.8 Q702.3,87.8 705.3,87.8 L714.9,87.8 Q717.9,87.8 717.9,90.8 L717.9,298.0 Z" fill="#f47230"><title>NEG_UNCERT. · Recall: 0.87</title></path>
+<path d="M719.9,298.0 L719.9,84.0 Q719.9,81.0 722.9,81.0 L732.5,81.0 Q735.5,81.0 735.5,84.0 L735.5,298.0 Z" fill="#00b894"><title>NEG_UNCERT. · F1: 0.90</title></path>
+<text x="714.1" y="312.0" font-size="10.5" text-anchor="end" font-weight="normal" fill="#191919" font-family="'Noto Sans','Noto Sans Bengali',sans-serif" transform="rotate(-30 714.1 312.0)">NEG_UNCERT.</text>
+<text x="405.0" y="380.0" font-size="12" text-anchor="middle" font-weight="bold" fill="#191919" font-family="'Noto Sans','Noto Sans Bengali',sans-serif">Entity type</text>
+<text x="16.0" y="177.0" font-size="12" text-anchor="middle" font-weight="bold" fill="#191919" font-family="'Noto Sans','Noto Sans Bengali',sans-serif" transform="rotate(-90 16.0 177.0)">Score</text>
+<text x="725.6" y="44.0" font-size="12" text-anchor="start" font-weight="normal" fill="#191919" font-family="'Noto Sans','Noto Sans Bengali',sans-serif">F1</text><rect x="709.6" y="34.0" width="11" height="11" rx="2" fill="#00b894"/><text x="644.4" y="44.0" font-size="12" text-anchor="start" font-weight="normal" fill="#191919" font-family="'Noto Sans','Noto Sans Bengali',sans-serif">Recall</text><rect x="628.4" y="34.0" width="11" height="11" rx="2" fill="#f47230"/><text x="541.6" y="44.0" font-size="12" text-anchor="start" font-weight="normal" fill="#191919" font-family="'Noto Sans','Noto Sans Bengali',sans-serif">Precision</text><rect x="525.6" y="34.0" width="11" height="11" rx="2" fill="#257de0"/>
+</svg>

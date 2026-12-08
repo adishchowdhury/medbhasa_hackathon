@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 432" width="760" height="432" role="img" aria-label="The 12 largest phenotype clusters (named by their most frequent predicted diagnosis)">
+<rect width="760" height="432" fill="#ffffff"/>
+<text x="14.0" y="24.0" font-size="15" text-anchor="start" font-weight="bold" fill="#191919" font-family="'Noto Sans','Noto Sans Bengali',sans-serif">The 12 largest phenotype clusters (named by their most frequent predicted diagnosis)</text>
+<line x1="290.0" x2="290.0" y1="58" y2="382" stroke="#e4e4e4" stroke-width="1"/>
+<text x="290.0" y="397.0" font-size="10.5" text-anchor="middle" font-weight="normal" fill="#5b5b5b" font-family="'Noto Sans','Noto Sans Bengali',sans-serif">0</text>
+<line x1="373.6" x2="373.6" y1="58" y2="382" stroke="#e4e4e4" stroke-width="1"/>
+<text x="373.6" y="397.0" font-size="10.5" text-anchor="middle" font-weight="normal" fill="#5b5b5b" font-family="'Noto Sans','Noto Sans Bengali',sans-serif">10</text>
+<line x1="457.2" x2="457.2" y1="58" y2="382" stroke="#e4e4e4" stroke-width="1"/>
+<text x="457.2" y="397.0" font-size="10.5" text-anchor="middle" font-weight="normal" fill="#5b5b5b" font-family="'Noto Sans','Noto Sans Bengali',sans-serif">20</text>
+<line x1="540.8" x2="540.8" y1="58" y2="382" stroke="#e4e4e4" stroke-width="1"/>
+<text x="540.8" y="397.0" font-size="10.5" text-anchor="middle" font-weight="normal" fill="#5b5b5b" font-family="'Noto Sans','Noto Sans Bengali',sans-serif">30</text>
+<line x1="624.4" x2="624.4" y1="58" y2="382" stroke="#e4e4e4" stroke-width="1"/>
+<text x="624.4" y="397.0" font-size="10.5" text-anchor="middle" font-weight="normal" fill="#5b5b5b" font-family="'Noto Sans','Noto Sans Bengali',sans-serif">40</text>
+<line x1="708.0" x2="708.0" y1="58" y2="382" stroke="#e4e4e4" stroke-width="1"/>
+<text x="708.0" y="397.0" font-size="10.5" text-anchor="middle" font-weight="normal" fill="#5b5b5b" font-family="'Noto Sans','Noto Sans Bengali',sans-serif">50</text>
+<line x1="290" x2="290" y1="58" y2="382" stroke="#9a9a9a" stroke-width="1"/>
+<path d="M290.0,62.0 L646.5,62.0 Q649.5,62.0 649.5,65.0 L649.5,78.0 Q649.5,81.0 646.5,81.0 L290.0,81.0 Z" fill="#257de0"><title>C0 · অ্যালার্জিক রাইনাইটিস · Notes: 43</title></path>
+<text x="653.5" y="75.0" font-size="9.5" text-anchor="start" font-weight="normal" fill="#191919" font-family="'Noto Sans','Noto Sans Bengali',sans-serif">43</text>
+<text x="282.0" y="75.5" font-size="13" text-anchor="end" font-weight="normal" fill="#191919" font-family="'Noto Sans','Noto Sans Bengali',sans-serif">C0 · অ্যালার্জিক রাইনাইটিস</text>
+<path d="M290.0,89.0 L596.3,89.0 Q599.3,89.0 599.3,92.0 L599.3,105.0 Q599.3,108.0 596.3,108.0 L290.0,108.0 Z" fill="#257de0"><title>C1 · আর্টিকারিয়া · Notes: 37</title></path>
+<text x="603.3" y="102.0" font-size="9.5" text-anchor="start" font-weight="normal" fill="#191919" font-family="'Noto Sans','Noto Sans Bengali',sans-serif">37</text>
+<text x="282.0" y="102.5" font-size="13" text-anchor="end" font-weight="normal" fill="#191919" font-family="'Noto Sans','Noto Sans Bengali',sans-serif">C1 · আর্টিকারিয়া</text>
+<path d="M290.0,116.0 L588.0,116.0 Q591.0,116.0 591.0,119.0 L591.0,132.0 Q591.0,135.0 588.0,135.0 L290.0,135.0 Z" fill="#257de0"><title>C2 · তীব্র ওটাইটিস মিডিয়া · Notes: 36</title></path>
+<text x="595.0" y="129.0" font-size="9.5" text-anchor="start" font-weight="normal" fill="#191919" font-family="'Noto Sans','Noto Sans Bengali',sans-serif">36</text>
+<text x="282.0" y="129.5" font-size="13" text-anchor="end" font-weight="normal" fill="#191919" font-family="'Noto Sans','Noto Sans Bengali',sans-serif">C2 · তীব্র ওটাইটিস মিডিয়া</text>
+<path d="M290.0,143.0 L579.6,143.0 Q582.6,143.0 582.6,146.0 L582.6,159.0 Q582.6,162.0 579.6,162.0 L290.0,162.0 Z" fill="#257de0"><title>C3 · স্ক্যাবিস · Notes: 35</title></path>
+<text x="586.6" y="156.0" font-size="9.5" text-anchor="start" font-weight="normal" fill="#191919" font-family="'Noto Sans','Noto Sans Bengali',sans-serif">35</text>
+<text x="282.0" y="156.5" font-size="13" text-anchor="end" font-weight="normal" fill="#191919" font-family="'Noto Sans','Noto Sans Bengali',sans-serif">C3 · স্ক্যাবিস</text>
+<path d="M290.0,170.0 L571.2,170.0 Q574.2,170.0 574.2,173.0 L574.2,186.0 Q574.2,189.0 571.2,189.0 L290.0,189.0 Z" fill="#257de0"><title>C4 · ভাইরাল সংক্রমণজনিত জ্বর · Notes: 34</title></path>
+<text x="578.2" y="183.0" font-size="9.5" text-anchor="start" font-weight="normal" fill="#191919" font-family="'Noto Sans','Noto Sans Bengali',sans-serif">34</text>
+<text x="282.0" y="183.5" font-size="13" text-anchor="end" font-weight="normal" fill="#191919" font-family="'Noto Sans','Noto Sans Bengali',sans-serif">C4 · ভাইরাল সংক্রমণজনিত জ্বর</text>
+<path d="M290.0,197.0 L562.9,197.0 Q565.9,197.0 565.9,200.0 L565.9,213.0 Q565.9,216.0 562.9,216.0 L290.0,216.0 Z" fill="#257de0"><title>C5 · গোড়ালিব্যথা · Notes: 33</title></path>
+<text x="569.9" y="210.0" font-size="9.5" text-anchor="start" font-weight="normal" fill="#191919" font-family="'Noto Sans','Noto Sans Bengali',sans-serif">33</text>
+<text x="282.0" y="210.5" font-size="13" text-anchor="end" font-weight="normal" fill="#191919" font-family="'Noto Sans','Noto Sans Bengali',sans-serif">C5 · গোড়ালিব্যথা</text>
+<path d="M290.0,224.0 L546.2,224.0 Q549.2,224.0 549.2,227.0 L549.2,240.0 Q549.2,243.0 546.2,243.0 L290.0,243.0 Z" fill="#257de0"><title>C6 · অ্যাটোপিক ডার্মাটাইটিস · Notes: 31</title></path>
+<text x="553.2" y="237.0" font-size="9.5" text-anchor="start" font-weight="normal" fill="#191919" font-family="'Noto Sans','Noto Sans Bengali',sans-serif">31</text>
+<text x="282.0" y="237.5" font-size="13" text-anchor="end" font-weight="normal" fill="#191919" font-family="'Noto Sans','Noto Sans Bengali',sans-serif">C6 · অ্যাটোপিক ডার্মাটাইটিস</text>
+<path d="M290.0,251.0 L546.2,251.0 Q549.2,251.0 549.2,254.0 L549.2,267.0 Q549.2,270.0 546.2,270.0 L290.0,270.0 Z" fill="#257de0"><title>C7 · টনসিলাইটিস · Notes: 31</title></path>
+<text x="553.2" y="264.0" font-size="9.5" text-anchor="start" font-weight="normal" fill="#191919" font-family="'Noto Sans','Noto Sans Bengali',sans-serif">31</text>
+<text x="282.0" y="264.5" font-size="13" text-anchor="end" font-weight="normal" fill="#191919" font-family="'Noto Sans','Noto Sans Bengali',sans-serif">C7 · টনসিলাইটিস</text>
+<path d="M290.0,278.0 L546.2,278.0 Q549.2,278.0 549.2,281.0 L549.2,294.0 Q549.2,297.0 546.2,297.0 L290.0,297.0 Z" fill="#257de0"><title>C8 · পেপটিক আলসার · Notes: 31</title></path>
+<text x="553.2" y="291.0" font-size="9.5" text-anchor="start" font-weight="normal" fill="#191919" font-family="'Noto Sans','Noto Sans Bengali',sans-serif">31</text>
+<text x="282.0" y="291.5" font-size="13" text-anchor="end" font-weight="normal" fill="#191919" font-family="'Noto Sans','Noto Sans Bengali',sans-serif">C8 · পেপটিক আলসার</text>
+<path d="M290.0,305.0 L537.8,305.0 Q540.8,305.0 540.8,308.0 L540.8,321.0 Q540.8,324.0 537.8,324.0 L290.0,324.0 Z" fill="#257de0"><title>C9 · তীব্র ফ্যারিঞ্জাইটিস · Notes: 30</title></path>
+<text x="544.8" y="318.0" font-size="9.5" text-anchor="start" font-weight="normal" fill="#191919" font-family="'Noto Sans','Noto Sans Bengali',sans-serif">30</text>
+<text x="282.0" y="318.5" font-size="13" text-anchor="end" font-weight="normal" fill="#191919" font-family="'Noto Sans','Noto Sans Bengali',sans-serif">C9 · তীব্র ফ্যারিঞ্জাইটিস</text>
+<path d="M290.0,332.0 L537.8,332.0 Q540.8,332.0 540.8,335.0 L540.8,348.0 Q540.8,351.0 537.8,351.0 L290.0,351.0 Z" fill="#257de0"><title>C10 · ডেঙ্গু জ্বর · Notes: 30</title></path>
+<text x="544.8" y="345.0" font-size="9.5" text-anchor="start" font-weight="normal" fill="#191919" font-family="'Noto Sans','Noto Sans Bengali',sans-serif">30</text>
+<text x="282.0" y="345.5" font-size="13" text-anchor="end" font-weight="normal" fill="#191919" font-family="'Noto Sans','Noto Sans Bengali',sans-serif">C10 · ডেঙ্গু জ্বর</text>
+<path d="M290.0,359.0 L529.4,359.0 Q532.4,359.0 532.4,362.0 L532.4,375.0 Q532.4,378.0 529.4,378.0 L290.0,378.0 Z" fill="#257de0"><title>C11 · নিউমোনিয়া · Notes: 29</title></path>
+<text x="536.4" y="372.0" font-size="9.5" text-anchor="start" font-weight="normal" fill="#191919" font-family="'Noto Sans','Noto Sans Bengali',sans-serif">29</text>
+<text x="282.0" y="372.5" font-size="13" text-anchor="end" font-weight="normal" fill="#191919" font-family="'Noto Sans','Noto Sans Bengali',sans-serif">C11 · নিউমোনিয়া</text>
+<text x="499.0" y="422.0" font-size="12" text-anchor="middle" font-weight="bold" fill="#191919" font-family="'Noto Sans','Noto Sans Bengali',sans-serif">Number of notes in cluster</text>
+<text x="16.0" y="220.0" font-size="12" text-anchor="middle" font-weight="bold" fill="#191919" font-family="'Noto Sans','Noto Sans Bengali',sans-serif" transform="rotate(-90 16.0 220.0)">Cluster</text>
+</svg>

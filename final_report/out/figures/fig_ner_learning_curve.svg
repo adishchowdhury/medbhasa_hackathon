@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 340" width="760" height="340" role="img" aria-label="NER learning curve (fixed 40-note hold-out set, growing training set)">
+<rect width="760" height="340" fill="#ffffff"/>
+<text x="14.0" y="24.0" font-size="15" text-anchor="start" font-weight="bold" fill="#191919" font-family="'Noto Sans','Noto Sans Bengali',sans-serif">NER learning curve (fixed 40-note hold-out set, growing training set)</text>
+<line x1="66" x2="740" y1="284.0" y2="284.0" stroke="#e4e4e4"/>
+<text x="60.0" y="288.0" font-size="10.5" text-anchor="end" font-weight="normal" fill="#5b5b5b" font-family="'Noto Sans','Noto Sans Bengali',sans-serif">0.75</text>
+<line x1="66" x2="740" y1="227.0" y2="227.0" stroke="#e4e4e4"/>
+<text x="60.0" y="231.0" font-size="10.5" text-anchor="end" font-weight="normal" fill="#5b5b5b" font-family="'Noto Sans','Noto Sans Bengali',sans-serif">0.80</text>
+<line x1="66" x2="740" y1="170.0" y2="170.0" stroke="#e4e4e4"/>
+<text x="60.0" y="174.0" font-size="10.5" text-anchor="end" font-weight="normal" fill="#5b5b5b" font-family="'Noto Sans','Noto Sans Bengali',sans-serif">0.85</text>
+<line x1="66" x2="740" y1="113.0" y2="113.0" stroke="#e4e4e4"/>
+<text x="60.0" y="117.0" font-size="10.5" text-anchor="end" font-weight="normal" fill="#5b5b5b" font-family="'Noto Sans','Noto Sans Bengali',sans-serif">0.90</text>
+<line x1="66" x2="740" y1="56.0" y2="56.0" stroke="#e4e4e4"/>
+<text x="60.0" y="60.0" font-size="10.5" text-anchor="end" font-weight="normal" fill="#5b5b5b" font-family="'Noto Sans','Noto Sans Bengali',sans-serif">0.95</text>
+<line x1="66.0" x2="66.0" y1="284" y2="288" stroke="#9a9a9a"/>
+<text x="66.0" y="301.0" font-size="10.5" text-anchor="middle" font-weight="normal" fill="#5b5b5b" font-family="'Noto Sans','Noto Sans Bengali',sans-serif">0</text>
+<line x1="194.4" x2="194.4" y1="284" y2="288" stroke="#9a9a9a"/>
+<text x="194.4" y="301.0" font-size="10.5" text-anchor="middle" font-weight="normal" fill="#5b5b5b" font-family="'Noto Sans','Noto Sans Bengali',sans-serif">2000</text>
+<line x1="322.8" x2="322.8" y1="284" y2="288" stroke="#9a9a9a"/>
+<text x="322.8" y="301.0" font-size="10.5" text-anchor="middle" font-weight="normal" fill="#5b5b5b" font-family="'Noto Sans','Noto Sans Bengali',sans-serif">4000</text>
+<line x1="451.1" x2="451.1" y1="284" y2="288" stroke="#9a9a9a"/>
+<text x="451.1" y="301.0" font-size="10.5" text-anchor="middle" font-weight="normal" fill="#5b5b5b" font-family="'Noto Sans','Noto Sans Bengali',sans-serif">6000</text>
+<line x1="579.5" x2="579.5" y1="284" y2="288" stroke="#9a9a9a"/>
+<text x="579.5" y="301.0" font-size="10.5" text-anchor="middle" font-weight="normal" fill="#5b5b5b" font-family="'Noto Sans','Noto Sans Bengali',sans-serif">8000</text>
+<line x1="707.9" x2="707.9" y1="284" y2="288" stroke="#9a9a9a"/>
+<text x="707.9" y="301.0" font-size="10.5" text-anchor="middle" font-weight="normal" fill="#5b5b5b" font-family="'Noto Sans','Noto Sans Bengali',sans-serif">10000</text>
+<line x1="66" x2="740" y1="284" y2="284" stroke="#9a9a9a"/>
+<line x1="66" x2="66" y1="56" y2="284" stroke="#9a9a9a"/>
+<line x1="105.3" x2="105.3" y1="56" y2="284" stroke="#5b5b5b" stroke-dasharray="4 3"/>
+<text x="110.3" y="68.0" font-size="10.5" text-anchor="start" font-weight="normal" fill="#5b5b5b" font-family="'Noto Sans','Noto Sans Bengali',sans-serif">Round-1 size (612 tokens)</text>
+<path d="M134.4,178.4 L197.9,159.7 L321.0,123.7 L454.7,136.7 L599.2,96.6 L711.6,100.7" fill="none" stroke="#257de0" stroke-width="2"/>
+<circle cx="134.4" cy="178.4" r="3.6" fill="#257de0" stroke="#fff" stroke-width="1.5"><title>Precision: x=1065, y=0.843</title></circle>
+<circle cx="197.9" cy="159.7" r="3.6" fill="#257de0" stroke="#fff" stroke-width="1.5"><title>Precision: x=2055, y=0.859</title></circle>
+<circle cx="321.0" cy="123.7" r="3.6" fill="#257de0" stroke="#fff" stroke-width="1.5"><title>Precision: x=3973, y=0.891</title></circle>
+<circle cx="454.7" cy="136.7" r="3.6" fill="#257de0" stroke="#fff" stroke-width="1.5"><title>Precision: x=6055, y=0.879</title></circle>
+<circle cx="599.2" cy="96.6" r="3.6" fill="#257de0" stroke="#fff" stroke-width="1.5"><title>Precision: x=8306, y=0.914</title></circle>
+<circle cx="711.6" cy="100.7" r="3.6" fill="#257de0" stroke="#fff" stroke-width="1.5"><title>Precision: x=10058, y=0.911</title></circle>
+<path d="M134.4,254.9 L197.9,217.7 L321.0,173.5 L454.7,157.2 L599.2,120.0 L711.6,117.7" fill="none" stroke="#f47230" stroke-width="2"/>
+<circle cx="134.4" cy="254.9" r="3.6" fill="#f47230" stroke="#fff" stroke-width="1.5"><title>Recall: x=1065, y=0.775</title></circle>
+<circle cx="197.9" cy="217.7" r="3.6" fill="#f47230" stroke="#fff" stroke-width="1.5"><title>Recall: x=2055, y=0.808</title></circle>
+<circle cx="321.0" cy="173.5" r="3.6" fill="#f47230" stroke="#fff" stroke-width="1.5"><title>Recall: x=3973, y=0.847</title></circle>
+<circle cx="454.7" cy="157.2" r="3.6" fill="#f47230" stroke="#fff" stroke-width="1.5"><title>Recall: x=6055, y=0.861</title></circle>
+<circle cx="599.2" cy="120.0" r="3.6" fill="#f47230" stroke="#fff" stroke-width="1.5"><title>Recall: x=8306, y=0.894</title></circle>
+<circle cx="711.6" cy="117.7" r="3.6" fill="#f47230" stroke="#fff" stroke-width="1.5"><title>Recall: x=10058, y=0.896</title></circle>
+<path d="M134.4,218.2 L197.9,189.6 L321.0,149.3 L454.7,147.1 L599.2,108.4 L711.6,109.2" fill="none" stroke="#00b894" stroke-width="2"/>
+<circle cx="134.4" cy="218.2" r="3.6" fill="#00b894" stroke="#fff" stroke-width="1.5"><title>F1: x=1065, y=0.808</title></circle>
+<circle cx="197.9" cy="189.6" r="3.6" fill="#00b894" stroke="#fff" stroke-width="1.5"><title>F1: x=2055, y=0.833</title></circle>
+<circle cx="321.0" cy="149.3" r="3.6" fill="#00b894" stroke="#fff" stroke-width="1.5"><title>F1: x=3973, y=0.868</title></circle>
+<circle cx="454.7" cy="147.1" r="3.6" fill="#00b894" stroke="#fff" stroke-width="1.5"><title>F1: x=6055, y=0.870</title></circle>
+<circle cx="599.2" cy="108.4" r="3.6" fill="#00b894" stroke="#fff" stroke-width="1.5"><title>F1: x=8306, y=0.904</title></circle>
+<circle cx="711.6" cy="109.2" r="3.6" fill="#00b894" stroke="#fff" stroke-width="1.5"><title>F1: x=10058, y=0.903</title></circle>
+<text x="721.6" y="44.0" font-size="12" text-anchor="start" font-weight="normal" fill="#191919" font-family="'Noto Sans','Noto Sans Bengali',sans-serif">F1</text><rect x="705.6" y="34.0" width="11" height="11" rx="2" fill="#00b894"/><text x="640.4" y="44.0" font-size="12" text-anchor="start" font-weight="normal" fill="#191919" font-family="'Noto Sans','Noto Sans Bengali',sans-serif">Recall</text><rect x="624.4" y="34.0" width="11" height="11" rx="2" fill="#f47230"/><text x="537.6" y="44.0" font-size="12" text-anchor="start" font-weight="normal" fill="#191919" font-family="'Noto Sans','Noto Sans Bengali',sans-serif">Precision</text><rect x="521.6" y="34.0" width="11" height="11" rx="2" fill="#257de0"/>
+<text x="403.0" y="330.0" font-size="12" text-anchor="middle" font-weight="bold" fill="#191919" font-family="'Noto Sans','Noto Sans Bengali',sans-serif">Number of training tokens</text>
+<text x="16.0" y="170.0" font-size="12" text-anchor="middle" font-weight="bold" fill="#191919" font-family="'Noto Sans','Noto Sans Bengali',sans-serif" transform="rotate(-90 16.0 170.0)">Entity-level score</text>
+</svg>
