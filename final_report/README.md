@@ -9,7 +9,7 @@ Deliverables requested by the organisers (report + paper), in `out/`:
 | `out/MedBhasha_JUSL_Health_Home_architecture.svg` | same diagram, vector, with subsetted Noto fonts embedded so Bengali renders anywhere |
 | `out/figures/*.svg` | the report's 12 charts as individual vector files |
 
-The PDF ends with Appendix A, "Proof of work": cells from the executed demo notebook with their saved outputs, the 16 finale slides, and the reproducibility, test and validator logs. Their sources are in `sources/` (notebook, slide deck, logs). Rendering the slides needs LibreOffice (`soffice`) and `pdftoppm`.
+The PDF ends with Appendix A, "Verification logs": the reproducibility re-run, the sanity tests, the official validator reports and the run manifest. The logs are in `sources/`.
 
 Rebuild (needs Python deps from `requirements.txt`, `fonttools`, Node Playwright with Chromium, and the Noto Sans / Noto Serif / Noto Sans Bengali / Noto Serif Bengali fonts):
 

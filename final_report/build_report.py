@@ -29,7 +29,7 @@ FIG.mkdir(exist_ok=True)
 BN_DIGITS = str.maketrans("0123456789", "০১২৩৪৫৬৭৮৯")
 TEAM = "JUSL Health Home"
 INSTITUTION = "Jadavpur University, Kolkata, India"
-MEMBERS = ["Adrija Chowdhury (team lead)", "Shourjyo Bhattacharya", "Sourashish Mitra", "Sounak Roy"]
+MEMBERS = ["Adrija Chowdhury", "Shourjyo Bhattacharya", "Sourasish Mitra", "Sounak Roy"]
 
 
 def node(*args):
@@ -305,28 +305,6 @@ examples = "".join([
 ])
 
 # ============================================================================ appendix data
-NB_SPEC = [
-    (4, "Stage 1 · loading the team's annotated corpus", {}),
-    (6, "Stage 1 · gold annotations of corpus notes (two of three shown)", {"md_limit": 2, "md_chars": 520}),
-    (10, "Stage 1 · official validate.py on the corpus", {"out_lines": 12}),
-    (12, "Stage 2 · deterministic tokenizer (same for annotation, training and inference)", {"out_lines": 12}),
-    (19, "Stage 3 · 5-fold cross-validation, random and domain-held-out, with ablations (≈ 6 min run)", {}),
-    (20, "Stage 3 · per-entity-type scores (domain-held-out)", {}),
-    (25, "Stage 4 · train on all 232 notes, predict the 1,691 released notes", {}),
-    (27, "Stage 4 · model output on unseen released notes (two of three shown)", {"md_limit": 2, "md_chars": 560}),
-    (28, "Stage 4 · official validator on the prediction file", {}),
-    (30, "Stage 5 · clustering: 42 configurations, selection by internal metrics", {}),
-    (31, "Stage 5 · the selection curves as plotted in the notebook", {}),
-    (38, "Stage 6 · RAG over the 30 released queries (the per-query table it prints is Table 7)", {"skip_html": True}),
-    (40, "Stage 6 · a generated answer (first of four shown in the notebook)", {"md_limit": 1, "md_chars": 900}),
-    (42, "Stage 7 · live query: default knowledge base", {"out_lines": 10}),
-    (44, "Stage 7 · the same query, strict team-only knowledge base", {}),
-    (46, "Stage 8 · reproducibility manifest", {"out_lines": 14}),
-]
-nb_html = proof.notebook_cells(NB_SPEC)
-slides = proof.slide_images(DST / "slides")
-slides_html = "".join(f'<figure class="slide"><img src="{proof.b64img(p)}"><figcaption>Slide {i}</figcaption></figure>'
-                      for i, p in enumerate(slides, 1))
 repro = (HERE / "sources" / "reproducibility_rerun_2026-12-08.log").read_text(encoding="utf-8").strip()
 tests = (HERE / "sources" / "tests_2026-12-08.log").read_text(encoding="utf-8").strip()
 v1 = (ROOT / "round1_deliverables" / "validation_report.txt").read_text(encoding="utf-8").strip().split("\n")
@@ -620,15 +598,8 @@ We also tested five queries that were not in the released set (for example hypot
 <b>Reproduction:</b> <code>python scripts/run_pipeline.py</code> (or "Run All" in <code>MedBhasha_Pipeline.ipynb</code>) regenerates every output, and <code>python scripts/check_reproducibility.py</code> verifies the hashes.
 <b>Corpus licence:</b> the team consents to release of the corpus under CC-BY-4.0, as stated in the competition rules.</p>
 
-<h2 class="pb">Appendix A. Proof of work</h2>
-<p>This appendix shows the work itself, not only its results: (A.1) cells from the team's executed demonstration notebook, with the outputs saved at run time; (A.2) the 16 slides presented at the grand finale; and (A.3) the verification logs.
-The notebook and slides are reproduced unchanged from the team's files (<code>final_report/sources/</code>). Long outputs are shortened where marked.</p>
-<h3>A.1 Executed notebook (MedBhasha_Demo.ipynb): code and saved outputs</h3>
-{nb_html}
-<section class="slidepages"><h3 style="margin-top:0">A.2 Grand-finale presentation (16 slides)</h3>
-<p class="small muted" style="margin:0 0 4px">Rendered from <code>JUSL_Health_Home_MedBhasha_Finale.pptx</code>. Every figure on the slides comes from the same pipeline outputs as this report.</p>
-<div class="slides">{slides_html}</div></section>
-<h3>A.3 Verification logs</h3>
+<h2 class="pb">Appendix A. Verification logs</h2>
+<p>The logs below were produced when the pipeline was checked for this report. They show that the results are reproducible, that the tests pass, and that both the gold corpus and the prediction file pass the official validator.</p>
 <p class="tcap">Full pipeline re-run for this report (8 December 2026) under a different <code>PYTHONHASHSEED</code>, compared file by file with the committed MD5 manifest</p>
 <pre class="log">$ python scripts/check_reproducibility.py
 {esc(repro)}</pre>
